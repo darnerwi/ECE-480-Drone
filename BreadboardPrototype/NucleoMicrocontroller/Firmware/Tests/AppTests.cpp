@@ -1,0 +1,238 @@
+#include "App.h"
+#include "main.h"
+#include "FakeImuBus.h"
+#include <cstdio>
+#include <cstring>
+
+extern "C" {
+UART_HandleTypeDef huart2{};
+CoreDebug_Type debugRegisters{};
+DWT_Type dwtRegisters{};
+GPIO_TypeDef gpioRegisters{};
+CoreDebug_Type* CoreDebug = &debugRegisters;
+DWT_Type* DWT = &dwtRegisters;
+GPIO_TypeDef* GPIOA = &gpioRegisters;
+uint32_t SystemCoreClock = 64000000U;
+extern volatile uint32_t UartTxCount, UartErrorCount;
+extern volatile uint32_t UartBusyCount, UartTimeoutCount;
+extern volatile uint32_t LastHalTick, HalTickStallCount;
+extern volatile HAL_StatusTypeDef UartStatus;
+}
+
+namespace {
+struct FakeState {
+  uint32_t tick = 0U;
+  uint32_t mask = 0U;
+  uint32_t startMask = 0U;
+  uint32_t abortMask = 0U;
+  unsigned starts = 0U;
+  unsigned aborts = 0U;
+  unsigned toggles = 0U;
+  GPIO_PinState ledState = GPIO_PIN_SET;
+  const uint8_t* bytes = nullptr;
+  uint16_t length = 0U;
+  HAL_StatusTypeDef nextStatus = HAL_OK;
+} fake;
+unsigned failures = 0U;
+
+void Expect(bool condition, const char* description)
+{
+  if (!condition)
+  {
+    std::fprintf(stderr, "FAIL: %s\n", description);
+    ++failures;
+  }
+}
+
+void Reset()
+{
+  /* Complete any previous fixture's TX before resetting observable state. */
+  HAL_UART_TxCpltCallback(&huart2);
+  fake = FakeState{};
+  UartTxCount = UartErrorCount = 0U;
+  UartBusyCount = UartTimeoutCount = HalTickStallCount = 0U;
+  LastHalTick = 0U;
+  UartStatus = HAL_OK;
+  FakeImuBus::Reset();
+  App_Init();
+}
+
+void AtMs(uint32_t ms, bool tickAdvances = true)
+{
+  DWT->CYCCNT = ms * (SystemCoreClock / 1000U);
+  if (tickAdvances) { fake.tick = ms; }
+  FakeImuBus::Advance(ms);
+  App_Task();
+}
+
+void TestCadenceAndCompletion()
+{
+  Reset();
+  AtMs(49U);
+  Expect(fake.starts == 0U, "no UART transmission before 50 ms");
+  AtMs(50U);
+  constexpr char expected[] = "IMU t_ms=50 ";
+  Expect(fake.starts == 1U, "scheduled period starts one UART transfer");
+  Expect(fake.ledState == GPIO_PIN_RESET && fake.toggles == 0U, "LD2 stays off during UART operation");
+  Expect(fake.bytes && fake.length == std::strlen(reinterpret_cast<const char*>(fake.bytes)),
+         "UART length excludes the terminating NUL");
+  Expect(fake.bytes && std::memcmp(fake.bytes, expected, sizeof(expected) - 1U) == 0,
+         "persistent UART bytes remain valid after App_Task returns");
+  Expect(UartTxCount == 0U, "starting a transfer does not count as completion");
+  char saved[256];
+  std::memcpy(saved, fake.bytes, fake.length);
+  AtMs(100U);
+  Expect(fake.starts == 1U && UartBusyCount == 1U && std::memcmp(fake.bytes, saved, fake.length) == 0,
+         "busy UART skips output without modifying the in-flight buffer");
+  HAL_UART_TxCpltCallback(&huart2);
+  HAL_UART_TxCpltCallback(&huart2);
+  Expect(UartTxCount == 1U, "completion counted once");
+  Expect(fake.mask == 0U && fake.startMask == 1U, "start protects state and restores interrupts");
+}
+
+void TestMissedDeadlines()
+{
+  Reset();
+  AtMs(50U);
+  HAL_UART_TxCpltCallback(&huart2);
+  AtMs(250U);
+  App_Task();
+  Expect(fake.starts == 2U && fake.toggles == 0U, "late service skips missed UART periods and leaves LD2 off");
+  HAL_UART_TxCpltCallback(&huart2);
+}
+
+void TestTimeoutWithStoppedTick()
+{
+  Reset();
+  AtMs(50U, false);
+  Expect(HalTickStallCount == 1U && fake.starts == 1U, "stopped HAL tick does not block UART");
+  AtMs(149U, false);
+  Expect(fake.aborts == 0U, "no abort before 100 ms");
+  AtMs(150U, false);
+  Expect(fake.aborts == 1U && UartTimeoutCount == 1U && UartErrorCount == 1U,
+         "lost completion aborts at 100 ms without HAL tick progress");
+  Expect(UartStatus == HAL_TIMEOUT && fake.mask == 0U && fake.abortMask == 1U,
+         "timeout status and interrupt mask are correct");
+  HAL_UART_TxCpltCallback(&huart2);
+  Expect(UartTxCount == 0U, "late completion after abort is ignored");
+  AtMs(200U, false);
+  HAL_UART_TxCpltCallback(&huart2);
+  Expect(fake.starts == 2U && UartTxCount == 1U, "next heartbeat retries after a timeout");
+}
+
+void TestCounterWrap()
+{
+  Reset();
+  const uint32_t cyclesPerMs = SystemCoreClock / 1000U;
+  DWT->CYCCNT = UINT32_MAX - 50U * cyclesPerMs;
+  App_Task();
+  DWT->CYCCNT += 99U * cyclesPerMs;
+  App_Task();
+  Expect(fake.aborts == 0U, "wrapped counter does not abort early");
+  DWT->CYCCNT += cyclesPerMs;
+  App_Task();
+  Expect(fake.aborts == 1U, "timeout crosses the 32-bit counter boundary");
+  DWT->CYCCNT += 400U * cyclesPerMs;
+  App_Task();
+  Expect(fake.starts == 2U && fake.toggles == 0U, "UART cadence crosses counter wrap and leaves LD2 off");
+  HAL_UART_TxCpltCallback(&huart2);
+}
+
+void TestStartFailures()
+{
+  Reset();
+  fake.nextStatus = HAL_BUSY;
+  AtMs(50U);
+  Expect(UartBusyCount == 1U && UartTxCount == 0U, "busy start is not a successful transfer");
+  fake.nextStatus = HAL_ERROR;
+  AtMs(100U);
+  Expect(UartErrorCount == 1U && UartStatus == HAL_ERROR, "failed start is diagnosed");
+  fake.nextStatus = HAL_OK;
+  AtMs(150U);
+  HAL_UART_TxCpltCallback(&huart2);
+  Expect(UartTxCount == 1U, "failed starts do not leave application TX active");
+}
+
+void TestCallbacksAndMask()
+{
+  Reset();
+  UART_HandleTypeDef unrelated{};
+  AtMs(50U);
+  HAL_UART_TxCpltCallback(&unrelated);
+  HAL_UART_ErrorCallback(&unrelated);
+  Expect(UartTxCount == 0U && UartErrorCount == 0U && fake.aborts == 0U,
+         "other UART callbacks are ignored");
+  HAL_UART_ErrorCallback(&huart2);
+  Expect(UartErrorCount == 1U && fake.aborts == 1U, "USART2 errors abort and report the transfer");
+  AtMs(100U);
+  HAL_UART_TxCpltCallback(&huart2);
+  Expect(UartTxCount == 1U, "next heartbeat recovers from a peripheral error");
+
+  Reset();
+  fake.mask = 1U;
+  AtMs(1U);
+  Expect(fake.mask == 1U, "early return preserves a disabled interrupt mask");
+  AtMs(50U);
+  Expect(fake.mask == 1U, "start preserves a disabled interrupt mask");
+  AtMs(150U);
+  Expect(fake.mask == 1U && fake.aborts == 1U, "abort preserves a disabled interrupt mask");
+}
+
+void TestLiveAndStaleOutput()
+{
+  Reset();
+  for (uint32_t ms = 1U; ms <= 300U; ++ms)
+  {
+    AtMs(ms);
+    HAL_UART_TxCpltCallback(&huart2);
+  }
+  const char* line = reinterpret_cast<const char*>(fake.bytes);
+  Expect(std::strstr(line, "status=OK") && std::strstr(line, "az_mg=1000") &&
+         std::strstr(line, "id=0x68 config=OK"), "verified sensor produces scaled live text");
+  Expect(fake.starts == 6U && UartTxCount == 6U, "display runs at 20 lines per second");
+  FakeImuBus::DataReady(false);
+  for (uint32_t ms = 301U; ms <= 450U; ++ms)
+  {
+    AtMs(ms);
+    HAL_UART_TxCpltCallback(&huart2);
+  }
+  Expect(std::strstr(line, "status=STALE") && !std::strstr(line, "ax_mg=") && !std::strstr(line, "status=OK"),
+         "stale output explicitly reports error and omits old measurements");
+}
+}  // namespace
+
+extern "C" uint32_t __get_PRIMASK(void) { return fake.mask; }
+extern "C" void __disable_irq(void) { fake.mask = 1U; }
+extern "C" void __set_PRIMASK(uint32_t mask) { fake.mask = mask; }
+extern "C" void __DSB(void) {}
+extern "C" void __ISB(void) {}
+extern "C" uint32_t HAL_GetTick(void) { return fake.tick; }
+extern "C" void HAL_GPIO_WritePin(GPIO_TypeDef*, uint16_t, GPIO_PinState state) { fake.ledState = state; }
+extern "C" void HAL_GPIO_TogglePin(GPIO_TypeDef*, uint16_t) { ++fake.toggles; }
+extern "C" HAL_StatusTypeDef HAL_UART_Transmit_IT(UART_HandleTypeDef*, const uint8_t* bytes, uint16_t length)
+{
+  ++fake.starts;
+  fake.startMask = fake.mask;
+  fake.bytes = bytes;
+  fake.length = length;
+  return fake.nextStatus;
+}
+extern "C" HAL_StatusTypeDef HAL_UART_AbortTransmit(UART_HandleTypeDef*)
+{
+  ++fake.aborts;
+  fake.abortMask = fake.mask;
+  return HAL_OK;
+}
+
+int main()
+{
+  TestCadenceAndCompletion();
+  TestMissedDeadlines();
+  TestTimeoutWithStoppedTick();
+  TestCounterWrap();
+  TestStartFailures();
+  TestCallbacksAndMask();
+  TestLiveAndStaleOutput();
+  std::printf("7 UART/application scenarios: %s (%u failed checks)\n", failures ? "FAIL" : "PASS", failures);
+  return failures ? 1 : 0;
+}
