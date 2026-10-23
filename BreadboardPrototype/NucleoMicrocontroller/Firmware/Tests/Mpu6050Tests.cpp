@@ -8,6 +8,15 @@ void Expect(bool condition, const char* description)
 {
   if (!condition) { std::fprintf(stderr, "FAIL: %s\n", description); ++failures; }
 }
+void RunScenario(const char* name, void (*test)())
+{
+  const unsigned before = failures;
+  std::printf("[RUN ] %s\n", name);
+  std::fflush(stdout);
+  test();
+  std::printf("[%s] %s\n", failures == before ? "PASS" : "FAIL", name);
+  std::fflush(stdout);
+}
 void Run(Mpu6050& imu, uint32_t first, uint32_t last)
 {
   for (uint32_t ms = first; ms <= last; ++ms) { FakeImuBus::Advance(ms); imu.Service(ms); }
@@ -123,8 +132,14 @@ void TestMillisecondWrap()
 
 int main()
 {
-  TestDecode(); TestInitializationAndCadence(); TestWrongIdentityAndRetry(); TestMissingAndFailedRead();
-  TestConfigMismatch(); TestStaleAndRecovery(); TestTimeoutAndBusy(); TestMillisecondWrap();
+  RunScenario("Signed decoding and unit conversions", TestDecode);
+  RunScenario("Identity, configuration and acquisition cadence", TestInitializationAndCadence);
+  RunScenario("Wrong identity and initialization retry", TestWrongIdentityAndRetry);
+  RunScenario("Missing device, failed reads and reconnect", TestMissingAndFailedRead);
+  RunScenario("Configuration readback mismatch", TestConfigMismatch);
+  RunScenario("Stale-data boundary and recovery", TestStaleAndRecovery);
+  RunScenario("Transfer timeout and hardware BUSY", TestTimeoutAndBusy);
+  RunScenario("Sensor millisecond rollover", TestMillisecondWrap);
   std::printf("8 MPU6050 scenarios: %s (%u failed checks)\n", failures ? "FAIL" : "PASS", failures);
   return failures ? 1 : 0;
 }

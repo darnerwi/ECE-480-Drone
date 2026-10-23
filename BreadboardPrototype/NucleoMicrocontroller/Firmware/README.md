@@ -91,6 +91,8 @@ Close Serial Monitor before capturing:
 py -3 Tests/analyze_imu_log.py build/hardware-tests/imu.log
 ```
 
+The capture command displays each reading in the terminal and immediately writes it to the log file. Use `-Seconds 300` for five minutes, or Ctrl+C to stop early; readings already written remain in the log. Add `-Quiet` to save without printing each reading. A second terminal can run `./Tests/run_app_tests.ps1` concurrently: these are host software tests with named RUN/PASS/FAIL output, and they do not use the COM port or move the physical sensor.
+
 The analyzer uses the Python standard library. It reports statuses, rates, timestamp/sequence progress, sample age, and first-10-second statistics. The statistics estimate stationary bias/noise only if the sensor remained still; they use the 20 Hz displayed subset, not all 100 Hz samples. Capture 12 seconds for a dedicated stationary test so the first 10-second window is complete.
 
 1. **Stationary:** rest for at least 10 seconds; record acceleration magnitude near 1000 mg and gyro mean/standard deviation. Record the pose and confirm it remained still.

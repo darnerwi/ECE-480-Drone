@@ -57,6 +57,16 @@ void Reset()
   App_Init();
 }
 
+void RunScenario(const char* name, void (*test)())
+{
+  const unsigned before = failures;
+  std::printf("[RUN ] %s\n", name);
+  std::fflush(stdout);
+  test();
+  std::printf("[%s] %s\n", failures == before ? "PASS" : "FAIL", name);
+  std::fflush(stdout);
+}
+
 void AtMs(uint32_t ms, bool tickAdvances = true)
 {
   DWT->CYCCNT = ms * (SystemCoreClock / 1000U);
@@ -226,13 +236,13 @@ extern "C" HAL_StatusTypeDef HAL_UART_AbortTransmit(UART_HandleTypeDef*)
 
 int main()
 {
-  TestCadenceAndCompletion();
-  TestMissedDeadlines();
-  TestTimeoutWithStoppedTick();
-  TestCounterWrap();
-  TestStartFailures();
-  TestCallbacksAndMask();
-  TestLiveAndStaleOutput();
+  RunScenario("UART cadence, completion and buffer ownership", TestCadenceAndCompletion);
+  RunScenario("UART missed deadlines", TestMissedDeadlines);
+  RunScenario("UART timeout with stopped HAL tick", TestTimeoutWithStoppedTick);
+  RunScenario("UART cycle-counter rollover", TestCounterWrap);
+  RunScenario("UART start failures", TestStartFailures);
+  RunScenario("UART callbacks and interrupt masks", TestCallbacksAndMask);
+  RunScenario("Live measurements and stale serial output", TestLiveAndStaleOutput);
   std::printf("7 UART/application scenarios: %s (%u failed checks)\n", failures ? "FAIL" : "PASS", failures);
   return failures ? 1 : 0;
 }
