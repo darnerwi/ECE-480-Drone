@@ -1,6 +1,6 @@
 """Summarize serial evidence; uses only the Python standard library.
 
-Window statistics describe displayed (20 Hz) readings, not all 100 Hz samples.
+Window statistics describe logged UART (20 Hz) readings, not all 100 Hz samples.
 They establish a stationary bias/noise measurement only if the sensor was still.
 """
 import argparse
@@ -65,7 +65,7 @@ def summarize(path, stats_seconds):
             "acceleration_magnitude_stddev_mg": statistics.pstdev(norms),
             "gyro_mean_mdps": {axis: statistics.mean(row[axis] for row in window) for axis in ("gx_mdps", "gy_mdps", "gz_mdps")},
             "gyro_stddev_mdps": {axis: statistics.pstdev(row[axis] for row in window) for axis in ("gx_mdps", "gy_mdps", "gz_mdps")},
-            "interpretation": "Bias/noise estimate requires the sensor to have remained stationary throughout this window; uses the displayed 20 Hz subset.",
+            "interpretation": "Bias/noise estimate requires the sensor to have remained stationary throughout this window; uses the logged 20 Hz subset.",
         }
     return result
 

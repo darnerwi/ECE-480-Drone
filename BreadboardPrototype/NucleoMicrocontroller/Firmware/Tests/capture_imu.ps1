@@ -3,9 +3,12 @@ param(
     [ValidateRange(1, 3600)][int]$Seconds = 30,
     [string]$OutputPath,
     [switch]$Quiet,
-    [ValidateSet('ALL', 'IMU', 'FLOW')][string]$Sensor = 'ALL'
+    [ValidateSet('ALL', 'IMU', 'FLOW')][string]$Sensor = 'ALL',
+    [ValidateRange(1, 20)][int]$DisplayHz = 1,
+    [switch]$Compact
 )
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'FormatSensorReading.ps1')
 if (-not $OutputPath) {
     $OutputPath = Join-Path (Split-Path -Parent $PSScriptRoot) ('build/hardware-tests/sensors-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log')
 }
@@ -21,6 +24,7 @@ $capturedCount = 0
 $flowCount = 0
 $unexpectedCount = 0
 $nextNoDataNotice = 5.0
+$lastDisplayBucket = @{ IMU = -1L; FLOW = -1L }
 $watch = [System.Diagnostics.Stopwatch]::new()
 try {
     $serial.Open() # Close Serial Monitor first: only one reader can own a COM port.
@@ -32,22 +36,34 @@ try {
     try { $null = $serial.ReadLine() } catch [System.TimeoutException] { }
     $watch.Start()
     Write-Host ("Streaming {0} at 115200 baud for {1} seconds. Log: {2}" -f $Port, $Seconds, $absolutePath)
+    Write-Host ("Terminal display: up to {0} updates/second per sensor. All received lines are saved." -f $DisplayHz)
     while ($watch.Elapsed.TotalSeconds -lt $Seconds) {
         try {
             $line = $serial.ReadLine().TrimEnd("`r")
             if ($line.Length -gt 0) { $writer.WriteLine($line) }
+            $kind = $null
             if ($line.StartsWith('IMU ')) {
                 ++$capturedCount
-                if (-not $Quiet -and $Sensor -ne 'FLOW') { Write-Output $line }
+                $kind = 'IMU'
             } elseif ($line.StartsWith('FLOW ')) {
                 ++$flowCount
-                if (-not $Quiet -and $Sensor -ne 'IMU') { Write-Output $line }
+                $kind = 'FLOW'
             } elseif ($line.Length -gt 0) {
                 if ($unexpectedCount -eq 0) {
                     Write-Warning 'Serial data is arriving, but it does not start with IMU or FLOW. The board may be running different firmware. Unexpected lines are shown as RAW and saved to the log.'
                 }
                 ++$unexpectedCount
                 if (-not $Quiet) { Write-Output ('RAW: ' + $line) }
+            }
+            if ($kind -and -not $Quiet -and ($Sensor -eq 'ALL' -or $Sensor -eq $kind)) {
+                # Keep reading/logging at full speed; select one reading
+                # per time bucket independently for each sensor.
+                $bucket = [long][Math]::Floor($watch.Elapsed.TotalSeconds * $DisplayHz)
+                if ($bucket -ne $lastDisplayBucket[$kind]) {
+                    if ($Compact) { Write-Output $line }
+                    else { Write-Output (Format-SensorReading -Line $line) }
+                    $lastDisplayBucket[$kind] = $bucket
+                }
             }
         } catch [System.TimeoutException] { }
         if ($capturedCount -eq 0 -and $flowCount -eq 0 -and $unexpectedCount -eq 0 -and $watch.Elapsed.TotalSeconds -ge $nextNoDataNotice) {

@@ -47,9 +47,9 @@ For only optical data in the terminal:
 ./Tests/capture_sensors.ps1 -Port COM11 -Seconds 300 -Sensor FLOW
 ```
 
-Both streams are always saved, regardless of terminal filter. Ctrl+C stops early and preserves flushed lines. Existing `capture_imu.ps1` remains compatible. The IMU analyzer ignores valid FLOW lines and reports their count separately.
+The terminal defaults to 1 update/s per sensor and shows each measurement on its own labeled line, grouped into IMU and OPTICAL FLOW blocks. Add `-Compact` to restore the original single-line console output. Use `-DisplayHz 5` for five updates/s or `-DisplayHz 20` for up to the full UART rate. Both streams are always saved as raw single-line records at the full incoming rate, regardless of terminal formatting/filter/display rate. Ctrl+C stops early and preserves flushed lines; restart the command to apply display changes. Existing `capture_imu.ps1` remains compatible. The IMU analyzer ignores valid FLOW lines and reports their count separately.
 
-FLOW fields: MCU `t_ms`, approximate burst-start `sample_ms`, `seq`, raw signed `dx/dy`, `mot`, `squal`, `shutter`, raw image sum/min/max, observation byte, status and identity. The synchronous burst takes about 0.2 ms; the timestamp is not a hardware frame timestamp. Displayed deltas are the latest 100 Hz incremental read, sampled for 20 Hz display. Do not sum displayed deltas for total displacement or treat counts as physical velocity/distance.
+FLOW fields: MCU `t_ms`, approximate burst-start `sample_ms`, `seq`, raw signed `dx/dy`, `mot`, `squal`, `shutter`, raw image sum/min/max, observation byte, status and identity. The synchronous burst takes about 0.2 ms; the timestamp is not a hardware frame timestamp. Logged deltas are the latest 100 Hz incremental read sampled for 20 Hz UART output; the default terminal selects a 1 Hz subset of those rows. Do not sum logged/displayed deltas for total displacement or treat counts as physical velocity/distance.
 
 | Status | Meaning |
 | --- | --- |

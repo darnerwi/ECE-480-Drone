@@ -26,7 +26,7 @@ The module's I2C pull-ups must reference 3.3 V. INT is not needed: data-ready is
 
 Connect the ST-LINK USB port. In VS Code: **Ctrl+Shift+P → Open Serial → COM11 → 115200 baud**, 8 data bits, no parity, 1 stop bit, no flow control. Close other readers of COM11 first.
 
-Output appears about 20 times per second. Actual example:
+UART output is about 20 lines/s per sensor; the terminal defaults to 1 update/s per sensor. Actual example:
 
 ```text
 IMU t_ms=76307 sample_ms=76303 seq=7612 ax_mg=121 ay_mg=-10 az_mg=982 gx_mdps=-1412 gy_mdps=473 gz_mdps=274 status=OK id=0x68 config=OK errors=0
@@ -34,7 +34,7 @@ IMU t_ms=76307 sample_ms=76303 seq=7612 ax_mg=121 ay_mg=-10 az_mg=982 gx_mdps=-1
 
 - `t_ms`: MCU uptime when the display update was scheduled.
 - `sample_ms`: MCU uptime when the latest sample read completed, not a hardware timestamp of the sensor's sampling edge.
-- `seq`: count of acquired samples; normally advances about 5 per displayed line (100 Hz acquisition, 20 Hz display).
+- `seq`: count of acquired samples; normally advances about 5 per logged UART line (100 Hz acquisition, 20 Hz UART output), or about 100 per default terminal update (1 Hz).
 - `a*_mg`: acceleration; **1000 mg = 1 g**. Resting acceleration magnitude should be near 1000 mg because it includes gravity.
 - `g*_mdps`: angular rate; **1000 mdps = 1 degree/second**. Resting gyro offset is reported without subtracting calibration.
 - `id=0x68 config=OK`: identity and every configured register passed readback. `errors` counts sensor faults.
@@ -101,11 +101,13 @@ Close Serial Monitor before capturing:
 py -3 Tests/analyze_imu_log.py build/hardware-tests/imu.log
 ```
 
-The capture command displays each reading in the terminal and immediately writes it to the log file. Use `-Seconds 300` for five minutes, or Ctrl+C to stop early; readings already written remain in the log. Add `-Quiet` to save without printing each reading. A second terminal can run `./Tests/run_app_tests.ps1` concurrently: these are host software tests with named RUN/PASS/FAIL output, and they do not use the COM port or move the physical sensor.
+The capture command immediately saves every reading and displays a selected subset in the terminal. Use `-Seconds 300` for five minutes, or Ctrl+C to stop early; readings already written remain in the log. Add `-Quiet` to save without printing each reading. A second terminal can run `./Tests/run_app_tests.ps1` concurrently: these are host software tests with named RUN/PASS/FAIL output, and they do not use the COM port or move the physical sensor.
 
 If the terminal shows the startup message but no measurements, the logger reports a warning every five seconds without complete serial lines. IMU and FLOW prefixes are recognized. Unexpected serial text is displayed with a `RAW:` prefix and preserved in the log, with a warning; it is never treated as recognized sensor data. For example, `MOT=`, `dX`, `dY` and `SQUAL` identify optical-flow debug output from different firmware. Build and flash the combined image from this Firmware folder, then run/continue the MCU. Selecting a source file in the editor or pulling the repository does not change the firmware already loaded on the board. The log analyzer counts unexpected lines separately as malformed, and the capture command fails if no recognized sensor lines arrived.
 
-The analyzer uses the Python standard library. It reports statuses, rates, timestamp/sequence progress, sample age, and first-10-second statistics. The statistics estimate stationary bias/noise only if the sensor remained still; they use the 20 Hz displayed subset, not all 100 Hz samples. Capture 12 seconds for a dedicated stationary test so the first 10-second window is complete.
+The terminal defaults to 1 update/s per sensor, with one labeled measurement per line in separate IMU and OPTICAL FLOW blocks. Values retain their original units and precision. Add `-Compact` for the original single-line format. Use `-DisplayHz 5` for five updates/s or `-DisplayHz 20` for up to the full UART rate. Display selection and formatting happen after each raw line is saved; acquisition and the full 20 Hz per-sensor log are unchanged. Stop a running capture with Ctrl+C and restart it to apply display changes.
+
+The analyzer uses the Python standard library. It reports statuses, rates, timestamp/sequence progress, sample age, and first-10-second statistics. The statistics estimate stationary bias/noise only if the sensor remained still; they use the 20 Hz logged UART subset, not all 100 Hz samples. Capture 12 seconds for a dedicated stationary test so the first 10-second window is complete.
 
 1. **Stationary:** rest for at least 10 seconds; record acceleration magnitude near 1000 mg and gyro mean/standard deviation. Record the pose and confirm it remained still.
 2. **Six orientations:** hold the labeled +X/−X, +Y/−Y and +Z/−Z axes upward in turn. The upward axis should read about +1000 mg, downward about −1000 mg, and the other two near zero. Record each pose using the module's axis markings.
