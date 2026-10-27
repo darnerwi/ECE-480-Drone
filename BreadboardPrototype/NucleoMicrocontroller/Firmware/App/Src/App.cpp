@@ -1,6 +1,8 @@
 #include "App.h"
 #include "Mpu6050.h"
 #include "ImuBus.h"
+#include "Paw3902.h"
+#include "FlowBus.h"
 #include "main.h"
 #include <cstdio>
 
@@ -18,13 +20,17 @@ volatile HAL_StatusTypeDef UartStatus = HAL_OK;
 volatile uint32_t ImuSampleCount = 0U;
 volatile uint32_t ImuErrorCount = 0U;
 volatile uint32_t ImuStatusCode = 0U;
+volatile uint32_t FlowSampleCount = 0U;
+volatile uint32_t FlowErrorCount = 0U;
+volatile uint32_t FlowStatusCode = 0U;
 }
 
 namespace {
 constexpr uint32_t kUartPeriodMs = 50U;
 constexpr uint32_t kTransmitTimeoutMs = 100U;
-char uartMessage[256] = {};
+char uartMessage[512] = {};
 Mpu6050 imu;
+Paw3902 flow;
 uint32_t previousCycles = 0U;
 uint64_t elapsedCycles = 0U;
 
@@ -106,6 +112,43 @@ void StartTransmit(uint32_t nowCycles, uint32_t nowMs)
     UartStatus = HAL_ERROR;
     return;
   }
+  const FlowSample& flowSample = flow.Latest();
+  const FlowHealth& flowHealth = flow.Health();
+  const size_t remaining = sizeof(uartMessage) - static_cast<size_t>(length);
+  int flowLength;
+  if (flow.Fresh(nowMs))
+  {
+    flowLength = std::snprintf(uartMessage + length, remaining,
+        "FLOW t_ms=%lu sample_ms=%lu seq=%lu dx=%ld dy=%ld mot=%u squal=%u shutter=%u "
+        "rawsum=%u rawmin=%u rawmax=%u obs=0x%02X status=%s id=0x%02X rev=0x%02X inv=0x%02X errors=%lu\r\n",
+        static_cast<unsigned long>(nowMs), static_cast<unsigned long>(flowSample.timestampMs),
+        static_cast<unsigned long>(flowSample.sequence), static_cast<long>(flowSample.dx),
+        static_cast<long>(flowSample.dy), static_cast<unsigned>((flowSample.motion >> 7U) & 1U),
+        static_cast<unsigned>(flowSample.squal), static_cast<unsigned>(flowSample.shutter),
+        static_cast<unsigned>(flowSample.rawSum), static_cast<unsigned>(flowSample.rawMin),
+        static_cast<unsigned>(flowSample.rawMax), static_cast<unsigned>(flowSample.observation),
+        flowSample.trackingValid ? "TRACKING" : "NO_TRACKING",
+        static_cast<unsigned>(flowHealth.productId), static_cast<unsigned>(flowHealth.revisionId),
+        static_cast<unsigned>(flowHealth.inverseId), static_cast<unsigned long>(flowHealth.errors));
+  }
+  else
+  {
+    const char* status = flowHealth.status == FlowStatus::Ready
+        ? (flowSample.valid ? "STALE" : "WAITING_SAMPLE") : Paw3902::StatusName(flowHealth.status);
+    flowLength = std::snprintf(uartMessage + length, remaining,
+        "FLOW t_ms=%lu seq=%lu status=%s id=0x%02X rev=0x%02X inv=0x%02X errors=%lu attempts=%lu spi=0x%08lX\r\n",
+        static_cast<unsigned long>(nowMs), static_cast<unsigned long>(flowHealth.samples), status,
+        static_cast<unsigned>(flowHealth.productId), static_cast<unsigned>(flowHealth.revisionId),
+        static_cast<unsigned>(flowHealth.inverseId), static_cast<unsigned long>(flowHealth.errors),
+        static_cast<unsigned long>(flowHealth.attempts), static_cast<unsigned long>(FlowBus_LastError()));
+  }
+  if (flowLength <= 0 || static_cast<size_t>(flowLength) >= remaining)
+  {
+    ++UartErrorCount;
+    UartStatus = HAL_ERROR;
+    return;
+  }
+  length += flowLength;
   const InterruptLock lock;
   transmitStartCycles = nowCycles;
   transmitActive = true;
@@ -140,8 +183,8 @@ extern "C" void App_Init(void)
   previousCycles = lastUartCycles;
   elapsedCycles = 0U;
   LastHalTick = HAL_GetTick();
-  HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, GPIO_PIN_RESET);
   imu.Begin(0U);
+  flow.Begin(0U);
 }
 
 extern "C" void App_Task(void)
@@ -151,9 +194,13 @@ extern "C" void App_Task(void)
   previousCycles = nowCycles;
   const uint32_t nowMs = static_cast<uint32_t>(elapsedCycles / (SystemCoreClock / 1000U));
   imu.Service(nowMs);
+  flow.Service(nowMs);
   ImuSampleCount = imu.Health().samples;
   ImuErrorCount = imu.Health().errors;
   ImuStatusCode = static_cast<uint32_t>(imu.Health().status);
+  FlowSampleCount = flow.Health().samples;
+  FlowErrorCount = flow.Health().errors;
+  FlowStatusCode = static_cast<uint32_t>(flow.Health().status);
   CheckTransmitTimeout(nowCycles);
   if (static_cast<uint32_t>(nowCycles - lastUartCycles) < uartPeriodCycles)
   {

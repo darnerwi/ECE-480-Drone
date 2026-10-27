@@ -2,7 +2,7 @@
 /**
   ******************************************************************************
   * @file           : main.c
-  * @brief          : NUCLEO-F103RB USART2 bring-up diagnostic
+  * @brief          : NUCLEO-F103RB IMU and optical-flow bring-up
   ******************************************************************************
   * @attention
   *
@@ -34,6 +34,7 @@
 
 UART_HandleTypeDef huart2;
 I2C_HandleTypeDef hi2c1;
+SPI_HandleTypeDef hspi1;
 
 /* USER CODE BEGIN PV */
 /* USER CODE END PV */
@@ -42,6 +43,7 @@ void SystemClock_Config(void);
 static void MX_GPIO_Init(void);
 static void MX_USART2_UART_Init(void);
 static void MX_I2C1_Init(void);
+static void MX_SPI1_Init(void);
 
 /* USER CODE BEGIN PFP */
 /* USER CODE END PFP */
@@ -66,6 +68,7 @@ int main(void)
 
   MX_GPIO_Init();
   MX_I2C1_Init();
+  MX_SPI1_Init();
   MX_USART2_UART_Init();
 
   /* USER CODE BEGIN 2 */
@@ -129,6 +132,27 @@ static void MX_I2C1_Init(void)
   }
 }
 
+static void MX_SPI1_Init(void)
+{
+  hspi1.Instance = SPI1;
+  hspi1.Init.Mode = SPI_MODE_MASTER;
+  hspi1.Init.Direction = SPI_DIRECTION_2LINES;
+  hspi1.Init.DataSize = SPI_DATASIZE_8BIT;
+  hspi1.Init.CLKPolarity = SPI_POLARITY_HIGH;
+  hspi1.Init.CLKPhase = SPI_PHASE_2EDGE;
+  hspi1.Init.NSS = SPI_NSS_SOFT;
+  /* APB2 is 64 MHz: /128 gives a conservative 500 kHz serial clock. */
+  hspi1.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_128;
+  hspi1.Init.FirstBit = SPI_FIRSTBIT_MSB;
+  hspi1.Init.TIMode = SPI_TIMODE_DISABLE;
+  hspi1.Init.CRCCalculation = SPI_CRCCALCULATION_DISABLE;
+  hspi1.Init.CRCPolynomial = 7;
+  if (HAL_SPI_Init(&hspi1) != HAL_OK)
+  {
+    Error_Handler();
+  }
+}
+
 static void MX_USART2_UART_Init(void)
 {
   /* USER CODE BEGIN USART2_Init 0 */
@@ -166,18 +190,23 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOA_CLK_ENABLE();
   __HAL_RCC_GPIOB_CLK_ENABLE();
 
-  HAL_GPIO_WritePin(GPIOA, GPIO_PIN_5, GPIO_PIN_RESET);
+  /* PA5 is SPI1 SCLK; it is no longer an independently controlled LED pin. */
+  HAL_GPIO_WritePin(PAW_NCS_GPIO_Port, PAW_NCS_Pin, GPIO_PIN_SET);
+  HAL_GPIO_WritePin(PAW_NRESET_GPIO_Port, PAW_NRESET_Pin, GPIO_PIN_SET);
 
   GPIO_InitStruct.Pin = B1_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_IT_RISING;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   HAL_GPIO_Init(B1_GPIO_Port, &GPIO_InitStruct);
 
-  GPIO_InitStruct.Pin = GPIO_PIN_5;
+  GPIO_InitStruct.Pin = PAW_NCS_Pin;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
-  GPIO_InitStruct.Pull = GPIO_NOPULL;
+  GPIO_InitStruct.Pull = GPIO_PULLUP;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
-  HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
+  HAL_GPIO_Init(PAW_NCS_GPIO_Port, &GPIO_InitStruct);
+
+  GPIO_InitStruct.Pin = PAW_NRESET_Pin;
+  HAL_GPIO_Init(PAW_NRESET_GPIO_Port, &GPIO_InitStruct);
 
   HAL_NVIC_SetPriority(EXTI15_10_IRQn, 0, 0);
   HAL_NVIC_EnableIRQ(EXTI15_10_IRQn);

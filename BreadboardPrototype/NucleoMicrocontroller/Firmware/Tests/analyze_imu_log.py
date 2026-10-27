@@ -18,7 +18,11 @@ def delta(later, earlier):
 def summarize(path, stats_seconds):
     rows = []
     malformed = 0
+    other_sensor_lines = 0
     for line in path.read_text(encoding="utf-8-sig").splitlines():
+        if line.startswith("FLOW "):
+            other_sensor_lines += 1
+            continue
         if not line.startswith("IMU "):
             malformed += 1
             continue
@@ -38,6 +42,7 @@ def summarize(path, stats_seconds):
     duration_ms = delta(rows[-1]["t_ms"], rows[0]["t_ms"])
     result = {
         "source": str(path), "lines": len(rows), "malformed_lines": malformed,
+        "other_sensor_lines": other_sensor_lines,
         "status_counts": dict(Counter(row["status"] for row in rows)),
         "mcu_span_seconds": duration_ms / 1000,
         "display_lines_per_second": (len(rows) - 1) * 1000 / duration_ms if duration_ms else None,

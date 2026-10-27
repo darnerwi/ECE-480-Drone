@@ -1,6 +1,7 @@
 #include "App.h"
 #include "main.h"
 #include "FakeImuBus.h"
+#include "FakeFlowBus.h"
 #include <cstdio>
 #include <cstring>
 
@@ -28,6 +29,7 @@ struct FakeState {
   unsigned starts = 0U;
   unsigned aborts = 0U;
   unsigned toggles = 0U;
+  unsigned ledWrites = 0U;
   GPIO_PinState ledState = GPIO_PIN_SET;
   const uint8_t* bytes = nullptr;
   uint16_t length = 0U;
@@ -54,6 +56,7 @@ void Reset()
   LastHalTick = 0U;
   UartStatus = HAL_OK;
   FakeImuBus::Reset();
+  FakeFlowBus::Reset();
   App_Init();
 }
 
@@ -72,6 +75,7 @@ void AtMs(uint32_t ms, bool tickAdvances = true)
   DWT->CYCCNT = ms * (SystemCoreClock / 1000U);
   if (tickAdvances) { fake.tick = ms; }
   FakeImuBus::Advance(ms);
+  FakeFlowBus::SetTime(ms);
   App_Task();
 }
 
@@ -83,13 +87,13 @@ void TestCadenceAndCompletion()
   AtMs(50U);
   constexpr char expected[] = "IMU t_ms=50 ";
   Expect(fake.starts == 1U, "scheduled period starts one UART transfer");
-  Expect(fake.ledState == GPIO_PIN_RESET && fake.toggles == 0U, "LD2 stays off during UART operation");
+  Expect(fake.ledWrites == 0U && fake.toggles == 0U, "application leaves SPI clock/LD2 pin under peripheral ownership");
   Expect(fake.bytes && fake.length == std::strlen(reinterpret_cast<const char*>(fake.bytes)),
          "UART length excludes the terminating NUL");
   Expect(fake.bytes && std::memcmp(fake.bytes, expected, sizeof(expected) - 1U) == 0,
          "persistent UART bytes remain valid after App_Task returns");
   Expect(UartTxCount == 0U, "starting a transfer does not count as completion");
-  char saved[256];
+  char saved[512];
   std::memcpy(saved, fake.bytes, fake.length);
   AtMs(100U);
   Expect(fake.starts == 1U && UartBusyCount == 1U && std::memcmp(fake.bytes, saved, fake.length) == 0,
@@ -107,7 +111,7 @@ void TestMissedDeadlines()
   HAL_UART_TxCpltCallback(&huart2);
   AtMs(250U);
   App_Task();
-  Expect(fake.starts == 2U && fake.toggles == 0U, "late service skips missed UART periods and leaves LD2 off");
+  Expect(fake.starts == 2U && fake.toggles == 0U, "late service skips missed UART periods without GPIO toggling");
   HAL_UART_TxCpltCallback(&huart2);
 }
 
@@ -144,7 +148,7 @@ void TestCounterWrap()
   Expect(fake.aborts == 1U, "timeout crosses the 32-bit counter boundary");
   DWT->CYCCNT += 400U * cyclesPerMs;
   App_Task();
-  Expect(fake.starts == 2U && fake.toggles == 0U, "UART cadence crosses counter wrap and leaves LD2 off");
+  Expect(fake.starts == 2U && fake.toggles == 0U, "UART cadence crosses counter wrap without GPIO toggling");
   HAL_UART_TxCpltCallback(&huart2);
 }
 
@@ -209,6 +213,31 @@ void TestLiveAndStaleOutput()
   Expect(std::strstr(line, "status=STALE") && !std::strstr(line, "ax_mg=") && !std::strstr(line, "status=OK"),
          "stale output explicitly reports error and omits old measurements");
 }
+void TestCombinedFlowOutput()
+{
+  Reset();
+  for (uint32_t ms = 1U; ms <= 400U; ++ms)
+  {
+    AtMs(ms);
+    HAL_UART_TxCpltCallback(&huart2);
+  }
+  const char* line = reinterpret_cast<const char*>(fake.bytes);
+  const char* flowLine = std::strstr(line, "FLOW ");
+  Expect(flowLine && std::strstr(flowLine, "status=TRACKING") &&
+         std::strstr(flowLine, "id=0x49 rev=0x01 inv=0xB6"),
+         "both sensors share one owned UART buffer with verified flow identity");
+  Expect(fake.length < 512U && std::strstr(line, "status=OK"), "combined output fits buffer and retains working IMU");
+  FakeFlowBus::FailNextRead();
+  for (uint32_t ms = 401U; ms <= 450U; ++ms)
+  {
+    AtMs(ms);
+    HAL_UART_TxCpltCallback(&huart2);
+  }
+  flowLine = std::strstr(line, "FLOW ");
+  Expect(flowLine && std::strstr(flowLine, "status=SPI_ERROR") && !std::strstr(flowLine, " dx="),
+         "flow read failure omits old counts without suppressing the IMU stream");
+  Expect(std::strstr(line, "status=OK") != nullptr, "IMU remains valid after independent flow fault");
+}
 }  // namespace
 
 extern "C" uint32_t __get_PRIMASK(void) { return fake.mask; }
@@ -217,7 +246,7 @@ extern "C" void __set_PRIMASK(uint32_t mask) { fake.mask = mask; }
 extern "C" void __DSB(void) {}
 extern "C" void __ISB(void) {}
 extern "C" uint32_t HAL_GetTick(void) { return fake.tick; }
-extern "C" void HAL_GPIO_WritePin(GPIO_TypeDef*, uint16_t, GPIO_PinState state) { fake.ledState = state; }
+extern "C" void HAL_GPIO_WritePin(GPIO_TypeDef*, uint16_t, GPIO_PinState state) { fake.ledState = state; ++fake.ledWrites; }
 extern "C" void HAL_GPIO_TogglePin(GPIO_TypeDef*, uint16_t) { ++fake.toggles; }
 extern "C" HAL_StatusTypeDef HAL_UART_Transmit_IT(UART_HandleTypeDef*, const uint8_t* bytes, uint16_t length)
 {
@@ -243,6 +272,7 @@ int main()
   RunScenario("UART start failures", TestStartFailures);
   RunScenario("UART callbacks and interrupt masks", TestCallbacksAndMask);
   RunScenario("Live measurements and stale serial output", TestLiveAndStaleOutput);
-  std::printf("7 UART/application scenarios: %s (%u failed checks)\n", failures ? "FAIL" : "PASS", failures);
+  RunScenario("Combined flow and IMU output with independent faults", TestCombinedFlowOutput);
+  std::printf("8 UART/application scenarios: %s (%u failed checks)\n", failures ? "FAIL" : "PASS", failures);
   return failures ? 1 : 0;
 }

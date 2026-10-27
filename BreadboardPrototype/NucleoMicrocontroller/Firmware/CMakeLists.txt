@@ -50,6 +50,8 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     App/Src/App.cpp
     App/Src/Mpu6050.cpp
     App/Src/ImuBus.cpp
+    App/Src/Paw3902.cpp
+    App/Src/FlowBus.cpp
 )
 
 # Add include paths
