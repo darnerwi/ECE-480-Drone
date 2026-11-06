@@ -1,0 +1,38 @@
+TOF HAL verification image: normal ranging is not started.
+########################################################
+#   Running HAL Verification Test - v1.4
+########################################################
+- SPI Slave: 1 
+
+1 > Timer Plausibility Test
+1 > PASS
+
+2 > Timer Wraparound Test
+2 > PASS
+
+3 > SPI Connection Test
+3 > PASS
+
+4 > SPI Maximum Data Length Test
+4 > PASS
+
+5 > GPIO Interrupt Test
+ERROR: GPIO interrupt test failed! The SPI IRQ callback yielded an error status: -1 (expected 0)
+########################################################
+#   FAIL: HAL Verification Test finished with error -1!
+########################################################
+
+TOF SPI trace[7] n=4 status=0 remaining=0/0 tx=14089021 rx=80089021
+TOF SPI trace[8] n=5 status=0 remaining=0/0 tx=167FFF7FE9 rx=007FFF7FE9
+TOF SPI trace[9] n=4 status=0 remaining=0/0 tx=18000003 rx=00000003
+TOF SPI trace[10] n=2 status=0 remaining=0/0 tx=1012 rx=0012
+TOF SPI trace[11] n=3 status=0 remaining=0/0 tx=12002B rx=00002B
+TOF SPI trace[12] n=4 status=0 remaining=0/0 tx=08048410 rx=00048410
+TOF SPI trace[13] n=5 status=0 remaining=0/0 tx=0AFE510F05 rx=00FE510F05
+TOF SPI trace[14] n=4 status=0 remaining=0/0 tx=0C000000 rx=80000000
+TOF SPI trace[15] n=4 status=0 remaining=0/0 tx=1E000000 rx=008C8D18
+TOF SPI trace[16] n=4 status=0 remaining=0/0 tx=2001FFFF rx=0001FFFF
+TOF SPI trace[17] n=4 status=0 remaining=0/0 tx=22FFFF04 rx=00FFFF04
+TOF SPI trace[18] n=3 status=0 remaining=0/0 tx=1C8000 rx=800000
+
+TOF HAL verification finished: sdk=-1. Power off after recording results.

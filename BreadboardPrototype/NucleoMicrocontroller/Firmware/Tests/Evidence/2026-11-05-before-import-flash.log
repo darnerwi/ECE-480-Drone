@@ -1,0 +1,150 @@
+FLOW t_ms=275751 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=275751 sample_ms=275715 seq=6889 range_mm=85784 amp=119 quality=57 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=275851 sample_ms=275846 seq=27544 ax_mg=58 ay_mg=-11 az_mg=983 gx_mdps=-1389 gy_mdps=473 gz_mdps=343 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=275851 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=275851 sample_ms=275834 seq=6892 range_mm=85783 amp=119 quality=59 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=275951 sample_ms=275946 seq=27554 ax_mg=57 ay_mg=-12 az_mg=984 gx_mdps=-1450 gy_mdps=480 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=275951 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=275951 sample_ms=275914 seq=6894 range_mm=85799 amp=119 quality=62 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276051 sample_ms=276046 seq=27564 ax_mg=56 ay_mg=-13 az_mg=980 gx_mdps=-1412 gy_mdps=465 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276051 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=276051 sample_ms=276035 seq=6897 range_mm=85806 amp=118 quality=54 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276151 sample_ms=276146 seq=27574 ax_mg=60 ay_mg=-15 az_mg=979 gx_mdps=-1404 gy_mdps=480 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276151 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=276151 sample_ms=276115 seq=6899 range_mm=85157 amp=119 quality=53 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276251 sample_ms=276246 seq=27584 ax_mg=57 ay_mg=-9 az_mg=983 gx_mdps=-1473 gy_mdps=519 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276251 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=276251 sample_ms=276234 seq=6902 range_mm=86508 amp=119 quality=57 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276351 sample_ms=276346 seq=27594 ax_mg=60 ay_mg=-10 az_mg=980 gx_mdps=-1404 gy_mdps=526 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276351 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=276351 sample_ms=276314 seq=6904 range_mm=86534 amp=119 quality=57 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276451 sample_ms=276446 seq=27604 ax_mg=58 ay_mg=-11 az_mg=981 gx_mdps=-1412 gy_mdps=488 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276451 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=251 attempts=251 spi=0x00000000
+TOF t_ms=276451 sample_ms=276435 seq=6907 range_mm=85809 amp=118 quality=62 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276551 sample_ms=276546 seq=27614 ax_mg=61 ay_mg=-13 az_mg=980 gx_mdps=-1450 gy_mdps=534 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276551 seq=0 status=INITIALIZING id=0x00 rev=0x00 inv=0x00 errors=251 attempts=252 spi=0x00000000
+TOF t_ms=276551 sample_ms=276515 seq=6909 range_mm=86522 amp=117 quality=48 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276651 sample_ms=276646 seq=27624 ax_mg=60 ay_mg=-11 az_mg=981 gx_mdps=-1404 gy_mdps=511 gz_mdps=320 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276651 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=276651 sample_ms=276634 seq=6912 range_mm=85774 amp=117 quality=45 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276751 sample_ms=276746 seq=27634 ax_mg=57 ay_mg=-10 az_mg=983 gx_mdps=-1389 gy_mdps=458 gz_mdps=351 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276751 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=276751 sample_ms=276714 seq=6914 range_mm=86519 amp=118 quality=48 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276851 sample_ms=276846 seq=27644 ax_mg=59 ay_mg=-12 az_mg=982 gx_mdps=-1435 gy_mdps=519 gz_mdps=320 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276851 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=276851 sample_ms=276835 seq=6917 range_mm=86550 amp=119 quality=50 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=276951 sample_ms=276946 seq=27654 ax_mg=61 ay_mg=-12 az_mg=980 gx_mdps=-1404 gy_mdps=488 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=276951 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=276951 sample_ms=276915 seq=6919 range_mm=85799 amp=119 quality=52 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277051 sample_ms=277046 seq=27664 ax_mg=60 ay_mg=-14 az_mg=980 gx_mdps=-1473 gy_mdps=427 gz_mdps=343 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277051 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=277051 sample_ms=277034 seq=6922 range_mm=85795 amp=120 quality=68 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277151 sample_ms=277146 seq=27674 ax_mg=59 ay_mg=-9 az_mg=982 gx_mdps=-1396 gy_mdps=465 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277151 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=277151 sample_ms=277114 seq=6924 range_mm=85796 amp=118 quality=46 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277251 sample_ms=277246 seq=27684 ax_mg=62 ay_mg=-10 az_mg=982 gx_mdps=-1412 gy_mdps=488 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277251 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=277251 sample_ms=277235 seq=6927 range_mm=85827 amp=116 quality=58 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277351 sample_ms=277346 seq=27694 ax_mg=61 ay_mg=-12 az_mg=978 gx_mdps=-1366 gy_mdps=511 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277351 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=277351 sample_ms=277315 seq=6929 range_mm=86490 amp=117 quality=55 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277451 sample_ms=277446 seq=27704 ax_mg=59 ay_mg=-12 az_mg=981 gx_mdps=-1381 gy_mdps=488 gz_mdps=335 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277451 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=277451 sample_ms=277434 seq=6932 range_mm=85811 amp=119 quality=52 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277551 sample_ms=277546 seq=27714 ax_mg=58 ay_mg=-11 az_mg=983 gx_mdps=-1419 gy_mdps=473 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277551 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=252 attempts=252 spi=0x00000000
+TOF t_ms=277551 sample_ms=277514 seq=6934 range_mm=85792 amp=119 quality=52 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277651 sample_ms=277646 seq=27724 ax_mg=58 ay_mg=-11 az_mg=981 gx_mdps=-1465 gy_mdps=541 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277651 seq=0 status=INITIALIZING id=0x00 rev=0x00 inv=0x00 errors=252 attempts=253 spi=0x00000000
+TOF t_ms=277651 sample_ms=277635 seq=6937 range_mm=86483 amp=119 quality=53 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277751 sample_ms=277746 seq=27734 ax_mg=59 ay_mg=-12 az_mg=979 gx_mdps=-1404 gy_mdps=458 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277751 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=277751 sample_ms=277715 seq=6939 range_mm=85800 amp=118 quality=55 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277851 sample_ms=277846 seq=27744 ax_mg=57 ay_mg=-10 az_mg=982 gx_mdps=-1389 gy_mdps=503 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277851 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=277851 sample_ms=277834 seq=6942 range_mm=85795 amp=118 quality=54 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=277951 sample_ms=277946 seq=27754 ax_mg=60 ay_mg=-13 az_mg=984 gx_mdps=-1442 gy_mdps=465 gz_mdps=358 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=277951 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=277951 sample_ms=277914 seq=6944 range_mm=85786 amp=117 quality=51 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278051 sample_ms=278046 seq=27764 ax_mg=62 ay_mg=-11 az_mg=984 gx_mdps=-1396 gy_mdps=511 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278051 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=278051 sample_ms=278035 seq=6947 range_mm=86525 amp=119 quality=56 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278151 sample_ms=278146 seq=27774 ax_mg=57 ay_mg=-12 az_mg=980 gx_mdps=-1450 gy_mdps=488 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278151 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=278151 sample_ms=278115 seq=6949 range_mm=85821 amp=118 quality=54 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278251 sample_ms=278246 seq=27784 ax_mg=57 ay_mg=-11 az_mg=985 gx_mdps=-1396 gy_mdps=496 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278251 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=278251 sample_ms=278234 seq=6952 range_mm=86533 amp=119 quality=58 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278351 sample_ms=278346 seq=27794 ax_mg=60 ay_mg=-10 az_mg=982 gx_mdps=-1374 gy_mdps=526 gz_mdps=358 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278351 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=278351 sample_ms=278314 seq=6954 range_mm=86535 amp=118 quality=53 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278451 sample_ms=278446 seq=27804 ax_mg=58 ay_mg=-10 az_mg=983 gx_mdps=-1404 gy_mdps=503 gz_mdps=358 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278451 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=278451 sample_ms=278435 seq=6957 range_mm=85806 amp=117 quality=46 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278551 sample_ms=278546 seq=27814 ax_mg=58 ay_mg=-10 az_mg=980 gx_mdps=-1343 gy_mdps=511 gz_mdps=328 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278551 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=278551 sample_ms=278515 seq=6959 range_mm=86551 amp=120 quality=52 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278651 sample_ms=278646 seq=27824 ax_mg=61 ay_mg=-10 az_mg=982 gx_mdps=-1465 gy_mdps=526 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278651 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=253 attempts=253 spi=0x00000000
+TOF t_ms=278651 sample_ms=278634 seq=6962 range_mm=86517 amp=120 quality=51 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278751 sample_ms=278746 seq=27834 ax_mg=60 ay_mg=-10 az_mg=979 gx_mdps=-1374 gy_mdps=503 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278751 seq=0 status=INITIALIZING id=0x00 rev=0x00 inv=0x00 errors=253 attempts=254 spi=0x00000000
+TOF t_ms=278751 sample_ms=278714 seq=6964 range_mm=85814 amp=120 quality=54 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278851 sample_ms=278846 seq=27844 ax_mg=60 ay_mg=-11 az_mg=980 gx_mdps=-1458 gy_mdps=458 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278851 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=278851 sample_ms=278835 seq=6967 range_mm=87445 amp=118 quality=55 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=278951 sample_ms=278946 seq=27854 ax_mg=58 ay_mg=-10 az_mg=980 gx_mdps=-1450 gy_mdps=450 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=278951 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=278951 sample_ms=278915 seq=6969 range_mm=85810 amp=119 quality=54 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279051 sample_ms=279046 seq=27864 ax_mg=61 ay_mg=-12 az_mg=981 gx_mdps=-1442 gy_mdps=473 gz_mdps=374 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279051 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279051 sample_ms=279034 seq=6972 range_mm=86505 amp=119 quality=57 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279151 sample_ms=279146 seq=27874 ax_mg=64 ay_mg=-11 az_mg=984 gx_mdps=-1442 gy_mdps=450 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279151 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279151 sample_ms=279114 seq=6974 range_mm=86539 amp=119 quality=49 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279251 sample_ms=279246 seq=27884 ax_mg=61 ay_mg=-9 az_mg=983 gx_mdps=-1412 gy_mdps=519 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279251 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279251 sample_ms=279235 seq=6977 range_mm=87455 amp=119 quality=55 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279351 sample_ms=279348 seq=27894 ax_mg=59 ay_mg=-10 az_mg=983 gx_mdps=-1404 gy_mdps=480 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279351 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279351 sample_ms=279315 seq=6979 range_mm=86519 amp=119 quality=44 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279451 sample_ms=279448 seq=27904 ax_mg=60 ay_mg=-11 az_mg=981 gx_mdps=-1442 gy_mdps=480 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279451 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279451 sample_ms=279434 seq=6982 range_mm=86520 amp=119 quality=44 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279551 sample_ms=279548 seq=27914 ax_mg=59 ay_mg=-11 az_mg=980 gx_mdps=-1404 gy_mdps=496 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279551 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279551 sample_ms=279514 seq=6984 range_mm=85789 amp=119 quality=44 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279651 sample_ms=279648 seq=27924 ax_mg=61 ay_mg=-10 az_mg=981 gx_mdps=-1473 gy_mdps=511 gz_mdps=320 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279651 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279651 sample_ms=279635 seq=6987 range_mm=85777 amp=118 quality=48 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279751 sample_ms=279748 seq=27934 ax_mg=58 ay_mg=-9 az_mg=979 gx_mdps=-1412 gy_mdps=473 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279751 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=254 attempts=254 spi=0x00000000
+TOF t_ms=279751 sample_ms=279715 seq=6989 range_mm=85807 amp=120 quality=52 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279851 sample_ms=279848 seq=27944 ax_mg=59 ay_mg=-7 az_mg=976 gx_mdps=-1427 gy_mdps=488 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279851 seq=0 status=INITIALIZING id=0x00 rev=0x00 inv=0x00 errors=254 attempts=255 spi=0x00000000
+TOF t_ms=279851 sample_ms=279834 seq=6992 range_mm=86508 amp=120 quality=49 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=279951 sample_ms=279948 seq=27954 ax_mg=60 ay_mg=-12 az_mg=979 gx_mdps=-1435 gy_mdps=480 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=279951 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=279951 sample_ms=279914 seq=6994 range_mm=86543 amp=119 quality=50 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280051 sample_ms=280048 seq=27964 ax_mg=62 ay_mg=-11 az_mg=982 gx_mdps=-1427 gy_mdps=496 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=280051 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=280051 sample_ms=280035 seq=6997 range_mm=86527 amp=119 quality=50 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280151 sample_ms=280148 seq=27974 ax_mg=60 ay_mg=-11 az_mg=980 gx_mdps=-1404 gy_mdps=534 gz_mdps=335 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=280151 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=280151 sample_ms=280115 seq=6999 range_mm=87443 amp=120 quality=53 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280251 sample_ms=280248 seq=27984 ax_mg=59 ay_mg=-11 az_mg=983 gx_mdps=-1389 gy_mdps=526 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=280251 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=280251 sample_ms=280234 seq=7002 range_mm=85787 amp=118 quality=56 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280351 sample_ms=280348 seq=27994 ax_mg=61 ay_mg=-10 az_mg=984 gx_mdps=-1450 gy_mdps=519 gz_mdps=335 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=280351 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=280351 sample_ms=280314 seq=7004 range_mm=85782 amp=119 quality=44 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280451 sample_ms=280448 seq=28004 ax_mg=61 ay_mg=-10 az_mg=983 gx_mdps=-1419 gy_mdps=488 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=280451 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=280451 sample_ms=280435 seq=7007 range_mm=85774 amp=117 quality=55 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280551 sample_ms=280548 seq=28014 ax_mg=58 ay_mg=-10 az_mg=984 gx_mdps=-1381 gy_mdps=519 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=280551 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=280551 sample_ms=280515 seq=7009 range_mm=85167 amp=118 quality=44 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280651 sample_ms=280648 seq=28024 ax_mg=61 ay_mg=-11 az_mg=983 gx_mdps=-1381 gy_mdps=458 gz_mdps=358 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=280651 seq=0 status=WRONG_ID id=0x00 rev=0x00 inv=0x00 errors=255 attempts=255 spi=0x00000000
+TOF t_ms=280651 sample_ms=280634 seq=7012 range_mm=85825 amp=118 quality=42 status=RANGING chip=0x00032AEA errors=0
+IMU t_ms=280751 sample_ms=280748 seq=28034 ax_mg=58 ay_mg=-11 az_mg=987 gx_mdps=-1412 gy_mdps=541 gz_mdps=305 status=OK id=0x68 config=OK errors=0

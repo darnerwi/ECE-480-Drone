@@ -1,0 +1,42 @@
+TOF HAL verification image: normal ranging is not started.
+########################################################
+#   Running HAL Verification Test - v1.4
+########################################################
+- SPI Slave: 1 
+
+1 > Timer Plausibility Test
+1 > PASS
+
+2 > Timer Wraparound Test
+2 > PASS
+
+3 > SPI Connection Test
+3 > PASS
+
+4 > SPI Maximum Data Length Test
+4 > PASS
+
+5 > GPIO Interrupt Test
+5 > PASS
+
+6 > GPIO Mode Test
+ERROR: EEPROM readout failed @ address 0x00, error code: -109!
+ERROR: GPIO mode test failed (1st attempt)!
+########################################################
+#   FAIL: HAL Verification Test finished with error -109!
+########################################################
+
+TOF SPI trace[8] n=5 status=0 remaining=0/0 tx=167FFF7FE9 rx=0016AC0F18
+TOF SPI trace[9] n=4 status=0 remaining=0/0 tx=18000003 rx=00B00F1A
+TOF SPI trace[10] n=2 status=0 remaining=0/0 tx=1012 rx=0012
+TOF SPI trace[11] n=3 status=0 remaining=0/0 tx=12002B rx=00002B
+TOF SPI trace[12] n=4 status=0 remaining=0/0 tx=08048410 rx=00000000
+TOF SPI trace[13] n=5 status=0 remaining=0/0 tx=0AFE510F05 rx=0093C400D9
+TOF SPI trace[14] n=4 status=0 remaining=0/0 tx=0C000000 rx=80980F0E
+TOF SPI trace[15] n=4 status=0 remaining=0/0 tx=1E000000 rx=008C8D18
+TOF SPI trace[16] n=4 status=0 remaining=0/0 tx=2001FFFF rx=00946EFE
+TOF SPI trace[17] n=4 status=0 remaining=0/0 tx=22FFFF04 rx=00F47D34
+TOF SPI trace[18] n=3 status=0 remaining=0/0 tx=1C8000 rx=80502F
+TOF SPI trace[19] n=3 status=0 remaining=0/0 tx=12004B rx=00002B
+
+TOF HAL verification finished: sdk=-109. Power off after recording results.

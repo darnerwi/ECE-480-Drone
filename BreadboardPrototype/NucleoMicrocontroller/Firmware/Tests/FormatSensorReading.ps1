@@ -5,6 +5,7 @@ function Format-SensorReading {
     $sensorName = switch ($parts[0]) {
         'IMU' { 'IMU' }
         'FLOW' { 'OPTICAL FLOW' }
+        'TOF' { 'TIME OF FLIGHT' }
         default { return $Line }
     }
     $labels = @{
@@ -35,6 +36,12 @@ function Format-SensorReading {
         attempts = 'Initialization attempts'
         i2c = 'I2C error bits'
         spi = 'SPI error bits'
+        range_mm = 'Range (mm)'
+        amp = 'Signal amplitude (LSB)'
+        quality = 'Signal quality (%)'
+        chip = 'Chip ID'
+        argus = 'Argus status code'
+        hw = 'Peripheral init error bits'
     }
     $formatted = [System.Collections.Generic.List[string]]::new()
     $formatted.Add(('--- {0} ---' -f $sensorName))

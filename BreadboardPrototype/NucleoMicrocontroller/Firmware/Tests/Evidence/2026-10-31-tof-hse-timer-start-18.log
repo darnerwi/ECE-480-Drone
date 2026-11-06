@@ -1,0 +1,4 @@
+
+TOF CS continuity: GPIO only; no SPI frame or measurement.
+TOF CS LOW: SCK held HIGH. Measure module pin 15; send U to restore CS HIGH.
+TOF CS continuity finished: CS HIGH, status=0. No measurement was started.

@@ -1,0 +1,12 @@
+
+TOF HAL diagnostic ready: keep beam contained.
+GPIO waits for a command.
+Power-cycle MCU and sensor together, then send H once to run HAL tests.
+S sends one SPI-only scope burst without starting measurements.
+L holds SCK HIGH and CS LOW for a meter check; U restores CS HIGH.
+P holds SCK/MOSI/CS HIGH; MISO/IRQ inputs. S bursts; U releases.
+E probes external-clock readiness without ToF access or a clock-source change.
+Normal ranging is disabled. MCU reset alone is not a sensor power cycle.
+
+TOF pin-high check: GPIO only; no SPI frame or measurement.
+TOF pins HIGH: SCK/MOSI/CS held HIGH; MISO/IRQ remain inputs. S sends SPI burst; U releases.

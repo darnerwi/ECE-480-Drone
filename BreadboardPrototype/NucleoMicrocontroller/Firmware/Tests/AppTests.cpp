@@ -2,6 +2,7 @@
 #include "main.h"
 #include "FakeImuBus.h"
 #include "FakeFlowBus.h"
+#include "FakeAfbrS50.h"
 #include <cstdio>
 #include <cstring>
 
@@ -57,6 +58,7 @@ void Reset()
   UartStatus = HAL_OK;
   FakeImuBus::Reset();
   FakeFlowBus::Reset();
+  FakeAfbrS50::Reset();
   App_Init();
 }
 
@@ -82,10 +84,10 @@ void AtMs(uint32_t ms, bool tickAdvances = true)
 void TestCadenceAndCompletion()
 {
   Reset();
-  AtMs(49U);
-  Expect(fake.starts == 0U, "no UART transmission before 50 ms");
-  AtMs(50U);
-  constexpr char expected[] = "IMU t_ms=50 ";
+  AtMs(99U);
+  Expect(fake.starts == 0U, "no UART transmission before 100 ms");
+  AtMs(100U);
+  constexpr char expected[] = "IMU t_ms=100 ";
   Expect(fake.starts == 1U, "scheduled period starts one UART transfer");
   Expect(fake.ledWrites == 0U && fake.toggles == 0U, "application leaves SPI clock/LD2 pin under peripheral ownership");
   Expect(fake.bytes && fake.length == std::strlen(reinterpret_cast<const char*>(fake.bytes)),
@@ -93,11 +95,11 @@ void TestCadenceAndCompletion()
   Expect(fake.bytes && std::memcmp(fake.bytes, expected, sizeof(expected) - 1U) == 0,
          "persistent UART bytes remain valid after App_Task returns");
   Expect(UartTxCount == 0U, "starting a transfer does not count as completion");
-  char saved[512];
+  char saved[768];
   std::memcpy(saved, fake.bytes, fake.length);
-  AtMs(100U);
-  Expect(fake.starts == 1U && UartBusyCount == 1U && std::memcmp(fake.bytes, saved, fake.length) == 0,
-         "busy UART skips output without modifying the in-flight buffer");
+  AtMs(150U);
+  Expect(fake.starts == 1U && UartBusyCount == 0U && std::memcmp(fake.bytes, saved, fake.length) == 0,
+         "service between periods leaves the in-flight buffer untouched");
   HAL_UART_TxCpltCallback(&huart2);
   HAL_UART_TxCpltCallback(&huart2);
   Expect(UartTxCount == 1U, "completion counted once");
@@ -107,9 +109,9 @@ void TestCadenceAndCompletion()
 void TestMissedDeadlines()
 {
   Reset();
-  AtMs(50U);
+  AtMs(100U);
   HAL_UART_TxCpltCallback(&huart2);
-  AtMs(250U);
+  AtMs(450U);
   App_Task();
   Expect(fake.starts == 2U && fake.toggles == 0U, "late service skips missed UART periods without GPIO toggling");
   HAL_UART_TxCpltCallback(&huart2);
@@ -118,20 +120,19 @@ void TestMissedDeadlines()
 void TestTimeoutWithStoppedTick()
 {
   Reset();
-  AtMs(50U, false);
+  AtMs(100U, false);
   Expect(HalTickStallCount == 1U && fake.starts == 1U, "stopped HAL tick does not block UART");
-  AtMs(149U, false);
+  AtMs(199U, false);
   Expect(fake.aborts == 0U, "no abort before 100 ms");
-  AtMs(150U, false);
+  AtMs(200U, false);
+  /* The UART period equals the timeout, so the next heartbeat follows the
+   * abort in the same service pass. */
   Expect(fake.aborts == 1U && UartTimeoutCount == 1U && UartErrorCount == 1U,
          "lost completion aborts at 100 ms without HAL tick progress");
-  Expect(UartStatus == HAL_TIMEOUT && fake.mask == 0U && fake.abortMask == 1U,
-         "timeout status and interrupt mask are correct");
+  Expect(fake.abortMask == 1U && fake.mask == 0U, "abort runs with interrupts masked and restores them");
+  Expect(fake.starts == 2U, "next heartbeat retries after a timeout");
   HAL_UART_TxCpltCallback(&huart2);
-  Expect(UartTxCount == 0U, "late completion after abort is ignored");
-  AtMs(200U, false);
-  HAL_UART_TxCpltCallback(&huart2);
-  Expect(fake.starts == 2U && UartTxCount == 1U, "next heartbeat retries after a timeout");
+  Expect(UartTxCount == 1U, "retried transfer completes normally");
 }
 
 void TestCounterWrap()
@@ -140,15 +141,18 @@ void TestCounterWrap()
   const uint32_t cyclesPerMs = SystemCoreClock / 1000U;
   DWT->CYCCNT = UINT32_MAX - 50U * cyclesPerMs;
   App_Task();
+  const unsigned startsBefore = fake.starts;
   DWT->CYCCNT += 99U * cyclesPerMs;
   App_Task();
-  Expect(fake.aborts == 0U, "wrapped counter does not abort early");
+  Expect(fake.aborts == 0U && fake.starts == startsBefore, "wrapped counter does not abort or send early");
   DWT->CYCCNT += cyclesPerMs;
   App_Task();
-  Expect(fake.aborts == 1U, "timeout crosses the 32-bit counter boundary");
-  DWT->CYCCNT += 400U * cyclesPerMs;
+  Expect(fake.aborts == 1U && fake.starts == startsBefore + 1U,
+         "timeout and cadence cross the 32-bit counter boundary");
+  HAL_UART_TxCpltCallback(&huart2);
+  DWT->CYCCNT += 100U * cyclesPerMs;
   App_Task();
-  Expect(fake.starts == 2U && fake.toggles == 0U, "UART cadence crosses counter wrap without GPIO toggling");
+  Expect(fake.starts == startsBefore + 2U && fake.toggles == 0U, "UART cadence continues after counter wrap without GPIO toggling");
   HAL_UART_TxCpltCallback(&huart2);
 }
 
@@ -156,13 +160,13 @@ void TestStartFailures()
 {
   Reset();
   fake.nextStatus = HAL_BUSY;
-  AtMs(50U);
+  AtMs(100U);
   Expect(UartBusyCount == 1U && UartTxCount == 0U, "busy start is not a successful transfer");
   fake.nextStatus = HAL_ERROR;
-  AtMs(100U);
+  AtMs(200U);
   Expect(UartErrorCount == 1U && UartStatus == HAL_ERROR, "failed start is diagnosed");
   fake.nextStatus = HAL_OK;
-  AtMs(150U);
+  AtMs(300U);
   HAL_UART_TxCpltCallback(&huart2);
   Expect(UartTxCount == 1U, "failed starts do not leave application TX active");
 }
@@ -171,14 +175,14 @@ void TestCallbacksAndMask()
 {
   Reset();
   UART_HandleTypeDef unrelated{};
-  AtMs(50U);
+  AtMs(100U);
   HAL_UART_TxCpltCallback(&unrelated);
   HAL_UART_ErrorCallback(&unrelated);
   Expect(UartTxCount == 0U && UartErrorCount == 0U && fake.aborts == 0U,
          "other UART callbacks are ignored");
   HAL_UART_ErrorCallback(&huart2);
   Expect(UartErrorCount == 1U && fake.aborts == 1U, "USART2 errors abort and report the transfer");
-  AtMs(100U);
+  AtMs(200U);
   HAL_UART_TxCpltCallback(&huart2);
   Expect(UartTxCount == 1U, "next heartbeat recovers from a peripheral error");
 
@@ -186,16 +190,16 @@ void TestCallbacksAndMask()
   fake.mask = 1U;
   AtMs(1U);
   Expect(fake.mask == 1U, "early return preserves a disabled interrupt mask");
-  AtMs(50U);
+  AtMs(100U);
   Expect(fake.mask == 1U, "start preserves a disabled interrupt mask");
-  AtMs(150U);
+  AtMs(200U);
   Expect(fake.mask == 1U && fake.aborts == 1U, "abort preserves a disabled interrupt mask");
 }
 
 void TestLiveAndStaleOutput()
 {
   Reset();
-  for (uint32_t ms = 1U; ms <= 300U; ++ms)
+  for (uint32_t ms = 1U; ms <= 600U; ++ms)
   {
     AtMs(ms);
     HAL_UART_TxCpltCallback(&huart2);
@@ -203,9 +207,9 @@ void TestLiveAndStaleOutput()
   const char* line = reinterpret_cast<const char*>(fake.bytes);
   Expect(std::strstr(line, "status=OK") && std::strstr(line, "az_mg=1000") &&
          std::strstr(line, "id=0x68 config=OK"), "verified sensor produces scaled live text");
-  Expect(fake.starts == 6U && UartTxCount == 6U, "display runs at 20 lines per second");
+  Expect(fake.starts == 6U && UartTxCount == 6U, "display runs at 10 lines per second");
   FakeImuBus::DataReady(false);
-  for (uint32_t ms = 301U; ms <= 450U; ++ms)
+  for (uint32_t ms = 601U; ms <= 800U; ++ms)
   {
     AtMs(ms);
     HAL_UART_TxCpltCallback(&huart2);
@@ -226,9 +230,9 @@ void TestCombinedFlowOutput()
   Expect(flowLine && std::strstr(flowLine, "status=TRACKING") &&
          std::strstr(flowLine, "id=0x49 rev=0x01 inv=0xB6"),
          "both sensors share one owned UART buffer with verified flow identity");
-  Expect(fake.length < 512U && std::strstr(line, "status=OK"), "combined output fits buffer and retains working IMU");
+  Expect(fake.length < 768U && std::strstr(line, "status=OK"), "combined output fits buffer and retains working IMU");
   FakeFlowBus::FailNextRead();
-  for (uint32_t ms = 401U; ms <= 450U; ++ms)
+  for (uint32_t ms = 401U; ms <= 500U; ++ms)
   {
     AtMs(ms);
     HAL_UART_TxCpltCallback(&huart2);
@@ -237,6 +241,35 @@ void TestCombinedFlowOutput()
   Expect(flowLine && std::strstr(flowLine, "status=SPI_ERROR") && !std::strstr(flowLine, " dx="),
          "flow read failure omits old counts without suppressing the IMU stream");
   Expect(std::strstr(line, "status=OK") != nullptr, "IMU remains valid after independent flow fault");
+}
+
+void TestTofOutput()
+{
+  Reset();
+  FakeAfbrS50::Ranging(742, 1850U, 96U);
+  for (uint32_t ms = 1U; ms <= 400U; ++ms)
+  {
+    AtMs(ms);
+    HAL_UART_TxCpltCallback(&huart2);
+  }
+  const char* line = reinterpret_cast<const char*>(fake.bytes);
+  const char* tofLine = std::strstr(line, "TOF ");
+  Expect(tofLine && std::strstr(tofLine, "range_mm=742 amp=1850 quality=96 status=RANGING") &&
+         std::strstr(tofLine, "chip=0x0012ABCD"), "ranging ToF line follows IMU and FLOW in one buffer");
+  Expect(std::strstr(line, "IMU ") && std::strstr(line, "FLOW ") && fake.length < 768U &&
+         line[fake.length - 1U] == '\n', "three-sensor frame fits the UART buffer");
+
+  FakeAfbrS50::InitFailed(-101);
+  for (uint32_t ms = 401U; ms <= 700U; ++ms)
+  {
+    AtMs(ms);
+    HAL_UART_TxCpltCallback(&huart2);
+  }
+  tofLine = std::strstr(line, "TOF ");
+  Expect(tofLine && std::strstr(tofLine, "status=INIT_FAILED") && std::strstr(tofLine, "argus=-101") &&
+         !std::strstr(tofLine, "range_mm="), "ToF failure reports diagnostics and omits old range");
+  Expect(std::strstr(line, "status=OK") && std::strstr(line, "status=TRACKING"),
+         "IMU and FLOW stay valid during an independent ToF fault");
 }
 }  // namespace
 
@@ -273,6 +306,7 @@ int main()
   RunScenario("UART callbacks and interrupt masks", TestCallbacksAndMask);
   RunScenario("Live measurements and stale serial output", TestLiveAndStaleOutput);
   RunScenario("Combined flow and IMU output with independent faults", TestCombinedFlowOutput);
-  std::printf("8 UART/application scenarios: %s (%u failed checks)\n", failures ? "FAIL" : "PASS", failures);
+  RunScenario("ToF output and independent ToF faults", TestTofOutput);
+  std::printf("9 UART/application scenarios: %s (%u failed checks)\n", failures ? "FAIL" : "PASS", failures);
   return failures ? 1 : 0;
 }

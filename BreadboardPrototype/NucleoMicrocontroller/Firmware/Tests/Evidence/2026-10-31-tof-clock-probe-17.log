@@ -1,0 +1,3 @@
+TOF external clock probe: no ToF access; system clock source is preserved.
+TOF external clock snapshot: RCC_CR=0x03075C83 RCC_CFGR=0x0038040A
+TOF external clock probe finished: status=0. Readiness is not a frequency or HAL verification.

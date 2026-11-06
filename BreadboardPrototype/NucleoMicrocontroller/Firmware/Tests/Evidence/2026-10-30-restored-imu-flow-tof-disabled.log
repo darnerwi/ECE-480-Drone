@@ -1,0 +1,500 @@
+FLOW t_ms=2050 sample_ms=2048 seq=193 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2100 sample_ms=2093 seq=195 ax_mg=64 ay_mg=-22 az_mg=975 gx_mdps=-1473 gy_mdps=580 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2100 sample_ms=2098 seq=198 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2150 sample_ms=2143 seq=200 ax_mg=65 ay_mg=-23 az_mg=975 gx_mdps=-1473 gy_mdps=511 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2150 sample_ms=2148 seq=203 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2200 sample_ms=2193 seq=205 ax_mg=64 ay_mg=-26 az_mg=979 gx_mdps=-1480 gy_mdps=603 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2200 sample_ms=2198 seq=208 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2250 sample_ms=2243 seq=210 ax_mg=62 ay_mg=-23 az_mg=981 gx_mdps=-1458 gy_mdps=549 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2250 sample_ms=2248 seq=213 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2300 sample_ms=2293 seq=215 ax_mg=71 ay_mg=-20 az_mg=965 gx_mdps=-1519 gy_mdps=419 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2300 sample_ms=2298 seq=218 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2350 sample_ms=2343 seq=220 ax_mg=63 ay_mg=-27 az_mg=981 gx_mdps=-1572 gy_mdps=862 gz_mdps=343 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2350 sample_ms=2348 seq=223 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2400 sample_ms=2393 seq=225 ax_mg=63 ay_mg=-24 az_mg=984 gx_mdps=-1442 gy_mdps=763 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2400 sample_ms=2398 seq=228 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2450 sample_ms=2443 seq=230 ax_mg=65 ay_mg=-24 az_mg=980 gx_mdps=-1396 gy_mdps=564 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2450 sample_ms=2448 seq=233 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2500 sample_ms=2493 seq=235 ax_mg=62 ay_mg=-24 az_mg=990 gx_mdps=-1549 gy_mdps=786 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2500 sample_ms=2498 seq=238 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2550 sample_ms=2543 seq=240 ax_mg=65 ay_mg=-23 az_mg=979 gx_mdps=-1328 gy_mdps=442 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2550 sample_ms=2548 seq=243 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2600 sample_ms=2593 seq=245 ax_mg=65 ay_mg=-27 az_mg=982 gx_mdps=-1488 gy_mdps=694 gz_mdps=343 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2600 sample_ms=2598 seq=248 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2650 sample_ms=2643 seq=250 ax_mg=66 ay_mg=-25 az_mg=978 gx_mdps=-1435 gy_mdps=419 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2650 sample_ms=2648 seq=253 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2700 sample_ms=2693 seq=255 ax_mg=67 ay_mg=-23 az_mg=975 gx_mdps=-1389 gy_mdps=511 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2700 sample_ms=2698 seq=258 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2750 sample_ms=2743 seq=260 ax_mg=67 ay_mg=-23 az_mg=980 gx_mdps=-1473 gy_mdps=534 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2750 sample_ms=2748 seq=263 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2800 sample_ms=2793 seq=265 ax_mg=67 ay_mg=-24 az_mg=978 gx_mdps=-1374 gy_mdps=496 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2800 sample_ms=2798 seq=268 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2850 sample_ms=2843 seq=270 ax_mg=67 ay_mg=-25 az_mg=982 gx_mdps=-1480 gy_mdps=603 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2850 sample_ms=2848 seq=273 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=2900 sample_ms=2893 seq=275 ax_mg=63 ay_mg=-24 az_mg=983 gx_mdps=-1419 gy_mdps=633 gz_mdps=351 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2900 sample_ms=2898 seq=278 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=2900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=2950 sample_ms=2943 seq=280 ax_mg=64 ay_mg=-24 az_mg=981 gx_mdps=-1465 gy_mdps=648 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=2950 sample_ms=2948 seq=283 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3000 sample_ms=2993 seq=285 ax_mg=66 ay_mg=-23 az_mg=977 gx_mdps=-1396 gy_mdps=580 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3000 sample_ms=2998 seq=288 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3050 sample_ms=3043 seq=290 ax_mg=65 ay_mg=-23 az_mg=979 gx_mdps=-1450 gy_mdps=534 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3050 sample_ms=3048 seq=293 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3100 sample_ms=3093 seq=295 ax_mg=65 ay_mg=-26 az_mg=971 gx_mdps=-1389 gy_mdps=572 gz_mdps=335 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3100 sample_ms=3098 seq=298 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3150 sample_ms=3143 seq=300 ax_mg=64 ay_mg=-23 az_mg=978 gx_mdps=-1412 gy_mdps=526 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3150 sample_ms=3148 seq=303 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3200 sample_ms=3193 seq=305 ax_mg=66 ay_mg=-26 az_mg=978 gx_mdps=-1435 gy_mdps=519 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3200 sample_ms=3198 seq=308 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3250 sample_ms=3243 seq=310 ax_mg=68 ay_mg=-24 az_mg=978 gx_mdps=-1473 gy_mdps=473 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3250 sample_ms=3248 seq=313 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3300 sample_ms=3293 seq=315 ax_mg=70 ay_mg=-24 az_mg=983 gx_mdps=-1435 gy_mdps=541 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3300 sample_ms=3298 seq=318 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3350 sample_ms=3343 seq=320 ax_mg=68 ay_mg=-22 az_mg=984 gx_mdps=-1488 gy_mdps=625 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3350 sample_ms=3348 seq=323 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3400 sample_ms=3393 seq=325 ax_mg=64 ay_mg=-24 az_mg=971 gx_mdps=-1396 gy_mdps=557 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3400 sample_ms=3398 seq=328 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3450 sample_ms=3443 seq=330 ax_mg=69 ay_mg=-26 az_mg=964 gx_mdps=-1480 gy_mdps=404 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3450 sample_ms=3448 seq=333 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3500 sample_ms=3493 seq=335 ax_mg=59 ay_mg=-25 az_mg=990 gx_mdps=-1488 gy_mdps=595 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3500 sample_ms=3498 seq=338 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3550 sample_ms=3543 seq=340 ax_mg=67 ay_mg=-25 az_mg=985 gx_mdps=-1396 gy_mdps=679 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3550 sample_ms=3548 seq=343 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3600 sample_ms=3593 seq=345 ax_mg=67 ay_mg=-27 az_mg=981 gx_mdps=-1473 gy_mdps=633 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3600 sample_ms=3598 seq=348 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3650 sample_ms=3643 seq=350 ax_mg=67 ay_mg=-24 az_mg=979 gx_mdps=-1435 gy_mdps=526 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3650 sample_ms=3648 seq=353 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3700 sample_ms=3693 seq=355 ax_mg=66 ay_mg=-23 az_mg=980 gx_mdps=-1412 gy_mdps=511 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3700 sample_ms=3698 seq=358 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3750 sample_ms=3743 seq=360 ax_mg=67 ay_mg=-22 az_mg=984 gx_mdps=-1419 gy_mdps=595 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3750 sample_ms=3748 seq=363 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3800 sample_ms=3793 seq=365 ax_mg=66 ay_mg=-23 az_mg=978 gx_mdps=-1412 gy_mdps=557 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3800 sample_ms=3798 seq=368 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3850 sample_ms=3843 seq=370 ax_mg=66 ay_mg=-29 az_mg=987 gx_mdps=-1412 gy_mdps=541 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3850 sample_ms=3848 seq=373 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=3900 sample_ms=3893 seq=375 ax_mg=62 ay_mg=-25 az_mg=979 gx_mdps=-1427 gy_mdps=511 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3900 sample_ms=3898 seq=378 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=3900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=3950 sample_ms=3943 seq=380 ax_mg=67 ay_mg=-24 az_mg=974 gx_mdps=-1473 gy_mdps=488 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=3950 sample_ms=3948 seq=383 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4000 sample_ms=3993 seq=385 ax_mg=68 ay_mg=-27 az_mg=975 gx_mdps=-1458 gy_mdps=511 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4000 sample_ms=3998 seq=388 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4050 sample_ms=4043 seq=390 ax_mg=67 ay_mg=-24 az_mg=976 gx_mdps=-1450 gy_mdps=587 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4050 sample_ms=4048 seq=393 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4100 sample_ms=4093 seq=395 ax_mg=61 ay_mg=-26 az_mg=985 gx_mdps=-1526 gy_mdps=572 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4100 sample_ms=4098 seq=398 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4150 sample_ms=4143 seq=400 ax_mg=65 ay_mg=-26 az_mg=977 gx_mdps=-1396 gy_mdps=458 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4150 sample_ms=4148 seq=403 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4200 sample_ms=4193 seq=405 ax_mg=64 ay_mg=-24 az_mg=996 gx_mdps=-1541 gy_mdps=854 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4200 sample_ms=4198 seq=408 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4250 sample_ms=4243 seq=410 ax_mg=63 ay_mg=-24 az_mg=985 gx_mdps=-1465 gy_mdps=778 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4250 sample_ms=4248 seq=413 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4300 sample_ms=4293 seq=415 ax_mg=65 ay_mg=-23 az_mg=983 gx_mdps=-1488 gy_mdps=534 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4300 sample_ms=4298 seq=418 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4350 sample_ms=4343 seq=420 ax_mg=67 ay_mg=-23 az_mg=978 gx_mdps=-1320 gy_mdps=412 gz_mdps=320 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4350 sample_ms=4348 seq=423 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4400 sample_ms=4393 seq=425 ax_mg=64 ay_mg=-23 az_mg=978 gx_mdps=-1419 gy_mdps=511 gz_mdps=221 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4400 sample_ms=4398 seq=428 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4450 sample_ms=4443 seq=430 ax_mg=67 ay_mg=-24 az_mg=981 gx_mdps=-1496 gy_mdps=564 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4450 sample_ms=4448 seq=433 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4500 sample_ms=4493 seq=435 ax_mg=65 ay_mg=-24 az_mg=980 gx_mdps=-1435 gy_mdps=572 gz_mdps=221 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4500 sample_ms=4498 seq=438 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4550 sample_ms=4543 seq=440 ax_mg=67 ay_mg=-23 az_mg=979 gx_mdps=-1427 gy_mdps=572 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4550 sample_ms=4548 seq=443 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4600 sample_ms=4593 seq=445 ax_mg=65 ay_mg=-24 az_mg=974 gx_mdps=-1381 gy_mdps=473 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4600 sample_ms=4598 seq=448 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4650 sample_ms=4643 seq=450 ax_mg=66 ay_mg=-27 az_mg=976 gx_mdps=-1404 gy_mdps=580 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4650 sample_ms=4648 seq=453 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4700 sample_ms=4693 seq=455 ax_mg=67 ay_mg=-24 az_mg=982 gx_mdps=-1473 gy_mdps=610 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4700 sample_ms=4698 seq=458 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4750 sample_ms=4743 seq=460 ax_mg=68 ay_mg=-25 az_mg=981 gx_mdps=-1358 gy_mdps=625 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4750 sample_ms=4748 seq=463 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4800 sample_ms=4793 seq=465 ax_mg=62 ay_mg=-26 az_mg=981 gx_mdps=-1404 gy_mdps=580 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4800 sample_ms=4798 seq=468 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4850 sample_ms=4843 seq=470 ax_mg=71 ay_mg=-23 az_mg=978 gx_mdps=-1419 gy_mdps=511 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4850 sample_ms=4848 seq=473 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=4900 sample_ms=4893 seq=475 ax_mg=62 ay_mg=-26 az_mg=975 gx_mdps=-1442 gy_mdps=519 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4900 sample_ms=4898 seq=478 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=4900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=4950 sample_ms=4943 seq=480 ax_mg=67 ay_mg=-25 az_mg=979 gx_mdps=-1412 gy_mdps=526 gz_mdps=221 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=4950 sample_ms=4948 seq=483 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5000 sample_ms=4993 seq=485 ax_mg=64 ay_mg=-24 az_mg=981 gx_mdps=-1450 gy_mdps=671 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5000 sample_ms=4998 seq=488 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5050 sample_ms=5043 seq=490 ax_mg=66 ay_mg=-23 az_mg=984 gx_mdps=-1404 gy_mdps=549 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5050 sample_ms=5048 seq=493 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5100 sample_ms=5093 seq=495 ax_mg=65 ay_mg=-23 az_mg=981 gx_mdps=-1435 gy_mdps=580 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5100 sample_ms=5098 seq=498 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5150 sample_ms=5143 seq=500 ax_mg=66 ay_mg=-25 az_mg=975 gx_mdps=-1427 gy_mdps=541 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5150 sample_ms=5148 seq=503 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5200 sample_ms=5193 seq=505 ax_mg=64 ay_mg=-26 az_mg=978 gx_mdps=-1396 gy_mdps=572 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5200 sample_ms=5198 seq=508 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5250 sample_ms=5243 seq=510 ax_mg=64 ay_mg=-22 az_mg=977 gx_mdps=-1496 gy_mdps=557 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5250 sample_ms=5248 seq=513 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5300 sample_ms=5293 seq=515 ax_mg=64 ay_mg=-25 az_mg=972 gx_mdps=-1427 gy_mdps=648 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5300 sample_ms=5298 seq=518 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5350 sample_ms=5343 seq=520 ax_mg=66 ay_mg=-25 az_mg=975 gx_mdps=-1381 gy_mdps=572 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5350 sample_ms=5348 seq=523 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5400 sample_ms=5393 seq=525 ax_mg=67 ay_mg=-23 az_mg=975 gx_mdps=-1458 gy_mdps=496 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5400 sample_ms=5398 seq=528 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5450 sample_ms=5443 seq=530 ax_mg=66 ay_mg=-25 az_mg=975 gx_mdps=-1358 gy_mdps=503 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5450 sample_ms=5448 seq=533 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5500 sample_ms=5493 seq=535 ax_mg=67 ay_mg=-20 az_mg=974 gx_mdps=-1381 gy_mdps=572 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5500 sample_ms=5498 seq=538 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5550 sample_ms=5543 seq=540 ax_mg=64 ay_mg=-21 az_mg=978 gx_mdps=-1404 gy_mdps=549 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5550 sample_ms=5548 seq=543 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5600 sample_ms=5593 seq=545 ax_mg=64 ay_mg=-25 az_mg=977 gx_mdps=-1366 gy_mdps=473 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5600 sample_ms=5598 seq=548 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5650 sample_ms=5643 seq=550 ax_mg=64 ay_mg=-23 az_mg=975 gx_mdps=-1404 gy_mdps=549 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5650 sample_ms=5648 seq=553 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5700 sample_ms=5693 seq=555 ax_mg=66 ay_mg=-25 az_mg=978 gx_mdps=-1473 gy_mdps=572 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5700 sample_ms=5698 seq=558 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5750 sample_ms=5743 seq=560 ax_mg=65 ay_mg=-25 az_mg=980 gx_mdps=-1458 gy_mdps=496 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5750 sample_ms=5748 seq=563 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5800 sample_ms=5793 seq=565 ax_mg=63 ay_mg=-24 az_mg=977 gx_mdps=-1374 gy_mdps=618 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5800 sample_ms=5798 seq=568 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5850 sample_ms=5843 seq=570 ax_mg=65 ay_mg=-23 az_mg=979 gx_mdps=-1381 gy_mdps=557 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5850 sample_ms=5848 seq=573 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=5900 sample_ms=5893 seq=575 ax_mg=66 ay_mg=-25 az_mg=980 gx_mdps=-1419 gy_mdps=534 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5900 sample_ms=5898 seq=578 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=5900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=5950 sample_ms=5943 seq=580 ax_mg=67 ay_mg=-22 az_mg=977 gx_mdps=-1389 gy_mdps=580 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=5950 sample_ms=5948 seq=583 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6000 sample_ms=5993 seq=585 ax_mg=64 ay_mg=-24 az_mg=978 gx_mdps=-1450 gy_mdps=519 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6000 sample_ms=5998 seq=588 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6050 sample_ms=6043 seq=590 ax_mg=66 ay_mg=-25 az_mg=977 gx_mdps=-1412 gy_mdps=511 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6050 sample_ms=6048 seq=593 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6100 sample_ms=6093 seq=595 ax_mg=64 ay_mg=-27 az_mg=978 gx_mdps=-1442 gy_mdps=557 gz_mdps=328 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6100 sample_ms=6098 seq=598 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6150 sample_ms=6143 seq=600 ax_mg=64 ay_mg=-22 az_mg=976 gx_mdps=-1442 gy_mdps=587 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6150 sample_ms=6148 seq=603 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6200 sample_ms=6193 seq=605 ax_mg=64 ay_mg=-23 az_mg=980 gx_mdps=-1442 gy_mdps=587 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6200 sample_ms=6198 seq=608 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6250 sample_ms=6243 seq=610 ax_mg=68 ay_mg=-23 az_mg=976 gx_mdps=-1381 gy_mdps=526 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6250 sample_ms=6248 seq=613 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6300 sample_ms=6293 seq=615 ax_mg=67 ay_mg=-24 az_mg=976 gx_mdps=-1480 gy_mdps=534 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6300 sample_ms=6298 seq=618 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6350 sample_ms=6343 seq=620 ax_mg=67 ay_mg=-23 az_mg=979 gx_mdps=-1450 gy_mdps=572 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6350 sample_ms=6348 seq=623 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6400 sample_ms=6393 seq=625 ax_mg=66 ay_mg=-25 az_mg=981 gx_mdps=-1404 gy_mdps=572 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6400 sample_ms=6398 seq=628 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6450 sample_ms=6443 seq=630 ax_mg=68 ay_mg=-22 az_mg=980 gx_mdps=-1396 gy_mdps=541 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6450 sample_ms=6448 seq=633 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6500 sample_ms=6493 seq=635 ax_mg=66 ay_mg=-25 az_mg=977 gx_mdps=-1458 gy_mdps=549 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6500 sample_ms=6498 seq=638 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6550 sample_ms=6543 seq=640 ax_mg=70 ay_mg=-23 az_mg=978 gx_mdps=-1435 gy_mdps=564 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6550 sample_ms=6548 seq=643 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6600 sample_ms=6593 seq=645 ax_mg=66 ay_mg=-25 az_mg=974 gx_mdps=-1427 gy_mdps=603 gz_mdps=351 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6600 sample_ms=6598 seq=648 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6650 sample_ms=6643 seq=650 ax_mg=65 ay_mg=-23 az_mg=983 gx_mdps=-1473 gy_mdps=618 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6650 sample_ms=6648 seq=653 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6700 sample_ms=6693 seq=655 ax_mg=66 ay_mg=-24 az_mg=973 gx_mdps=-1435 gy_mdps=496 gz_mdps=335 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6700 sample_ms=6698 seq=658 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6750 sample_ms=6743 seq=660 ax_mg=70 ay_mg=18 az_mg=1012 gx_mdps=-3068 gy_mdps=4641 gz_mdps=618 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6750 sample_ms=6748 seq=663 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6800 sample_ms=6793 seq=665 ax_mg=39 ay_mg=-33 az_mg=1070 gx_mdps=-2450 gy_mdps=1832 gz_mdps=419 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6800 sample_ms=6798 seq=668 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6850 sample_ms=6843 seq=670 ax_mg=60 ay_mg=-45 az_mg=1005 gx_mdps=-2000 gy_mdps=137 gz_mdps=190 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6850 sample_ms=6848 seq=673 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=6900 sample_ms=6893 seq=675 ax_mg=76 ay_mg=-11 az_mg=980 gx_mdps=68 gy_mdps=-946 gz_mdps=145 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6900 sample_ms=6898 seq=678 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=6900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=6950 sample_ms=6943 seq=680 ax_mg=64 ay_mg=-21 az_mg=980 gx_mdps=-1702 gy_mdps=961 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=6950 sample_ms=6948 seq=683 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7000 sample_ms=6993 seq=685 ax_mg=73 ay_mg=-19 az_mg=987 gx_mdps=-1229 gy_mdps=282 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7000 sample_ms=6998 seq=688 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7050 sample_ms=7043 seq=690 ax_mg=55 ay_mg=-25 az_mg=987 gx_mdps=-1648 gy_mdps=755 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7050 sample_ms=7048 seq=693 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7100 sample_ms=7093 seq=695 ax_mg=74 ay_mg=-22 az_mg=958 gx_mdps=-1206 gy_mdps=122 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7100 sample_ms=7098 seq=698 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7150 sample_ms=7143 seq=700 ax_mg=66 ay_mg=-20 az_mg=962 gx_mdps=-1419 gy_mdps=435 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7150 sample_ms=7148 seq=703 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7200 sample_ms=7193 seq=705 ax_mg=62 ay_mg=-31 az_mg=975 gx_mdps=-1465 gy_mdps=587 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7200 sample_ms=7198 seq=708 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7250 sample_ms=7243 seq=710 ax_mg=67 ay_mg=-22 az_mg=983 gx_mdps=-1526 gy_mdps=732 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7250 sample_ms=7248 seq=713 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7300 sample_ms=7293 seq=715 ax_mg=65 ay_mg=-28 az_mg=988 gx_mdps=-1519 gy_mdps=618 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7300 sample_ms=7298 seq=718 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7350 sample_ms=7343 seq=720 ax_mg=58 ay_mg=-29 az_mg=990 gx_mdps=-1450 gy_mdps=648 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7350 sample_ms=7348 seq=723 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7400 sample_ms=7393 seq=725 ax_mg=70 ay_mg=-19 az_mg=972 gx_mdps=-1366 gy_mdps=358 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7400 sample_ms=7398 seq=728 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7450 sample_ms=7443 seq=730 ax_mg=63 ay_mg=-27 az_mg=973 gx_mdps=-1480 gy_mdps=618 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7450 sample_ms=7448 seq=733 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7500 sample_ms=7493 seq=735 ax_mg=64 ay_mg=-25 az_mg=974 gx_mdps=-1412 gy_mdps=488 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7500 sample_ms=7498 seq=738 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7550 sample_ms=7543 seq=740 ax_mg=65 ay_mg=-20 az_mg=976 gx_mdps=-1496 gy_mdps=687 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7550 sample_ms=7548 seq=743 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7600 sample_ms=7593 seq=745 ax_mg=64 ay_mg=-29 az_mg=985 gx_mdps=-1496 gy_mdps=648 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7600 sample_ms=7598 seq=748 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7650 sample_ms=7643 seq=750 ax_mg=65 ay_mg=-23 az_mg=983 gx_mdps=-1442 gy_mdps=595 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7650 sample_ms=7648 seq=753 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7700 sample_ms=7693 seq=755 ax_mg=65 ay_mg=-19 az_mg=979 gx_mdps=-1458 gy_mdps=595 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7700 sample_ms=7698 seq=758 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7750 sample_ms=7743 seq=760 ax_mg=61 ay_mg=-27 az_mg=981 gx_mdps=-1343 gy_mdps=473 gz_mdps=221 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7750 sample_ms=7748 seq=763 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7800 sample_ms=7793 seq=765 ax_mg=69 ay_mg=-22 az_mg=979 gx_mdps=-1488 gy_mdps=625 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7800 sample_ms=7798 seq=768 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7850 sample_ms=7843 seq=770 ax_mg=65 ay_mg=-26 az_mg=979 gx_mdps=-1465 gy_mdps=648 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7850 sample_ms=7848 seq=773 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=7900 sample_ms=7893 seq=775 ax_mg=67 ay_mg=-25 az_mg=984 gx_mdps=-1404 gy_mdps=541 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7900 sample_ms=7898 seq=778 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=7900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=7950 sample_ms=7943 seq=780 ax_mg=63 ay_mg=-23 az_mg=982 gx_mdps=-1442 gy_mdps=557 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=7950 sample_ms=7948 seq=783 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8000 sample_ms=7993 seq=785 ax_mg=63 ay_mg=-25 az_mg=979 gx_mdps=-1450 gy_mdps=633 gz_mdps=320 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8000 sample_ms=7998 seq=788 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8050 sample_ms=8043 seq=790 ax_mg=64 ay_mg=-22 az_mg=977 gx_mdps=-1480 gy_mdps=503 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8050 sample_ms=8048 seq=793 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8100 sample_ms=8093 seq=795 ax_mg=63 ay_mg=-23 az_mg=980 gx_mdps=-1427 gy_mdps=595 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8100 sample_ms=8098 seq=798 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8150 sample_ms=8143 seq=800 ax_mg=61 ay_mg=-24 az_mg=979 gx_mdps=-1465 gy_mdps=496 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8150 sample_ms=8148 seq=803 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8200 sample_ms=8193 seq=805 ax_mg=73 ay_mg=-20 az_mg=974 gx_mdps=-1435 gy_mdps=664 gz_mdps=229 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8200 sample_ms=8198 seq=808 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8250 sample_ms=8243 seq=810 ax_mg=67 ay_mg=-25 az_mg=975 gx_mdps=-1419 gy_mdps=557 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8250 sample_ms=8248 seq=813 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8300 sample_ms=8293 seq=815 ax_mg=61 ay_mg=-28 az_mg=983 gx_mdps=-1480 gy_mdps=625 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8300 sample_ms=8298 seq=818 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8350 sample_ms=8343 seq=820 ax_mg=63 ay_mg=-24 az_mg=975 gx_mdps=-1458 gy_mdps=480 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8350 sample_ms=8348 seq=823 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8400 sample_ms=8393 seq=825 ax_mg=64 ay_mg=-26 az_mg=982 gx_mdps=-1511 gy_mdps=641 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8400 sample_ms=8398 seq=828 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8450 sample_ms=8443 seq=830 ax_mg=66 ay_mg=-22 az_mg=978 gx_mdps=-1458 gy_mdps=496 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8450 sample_ms=8448 seq=833 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8500 sample_ms=8493 seq=835 ax_mg=67 ay_mg=-22 az_mg=980 gx_mdps=-1412 gy_mdps=595 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8500 sample_ms=8498 seq=838 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8550 sample_ms=8543 seq=840 ax_mg=67 ay_mg=-25 az_mg=985 gx_mdps=-1419 gy_mdps=534 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8550 sample_ms=8548 seq=843 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8600 sample_ms=8593 seq=845 ax_mg=66 ay_mg=-21 az_mg=979 gx_mdps=-1450 gy_mdps=557 gz_mdps=328 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8600 sample_ms=8598 seq=848 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8650 sample_ms=8643 seq=850 ax_mg=66 ay_mg=-23 az_mg=979 gx_mdps=-1480 gy_mdps=541 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8650 sample_ms=8648 seq=853 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8700 sample_ms=8693 seq=855 ax_mg=62 ay_mg=-26 az_mg=981 gx_mdps=-1480 gy_mdps=625 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8700 sample_ms=8698 seq=858 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8750 sample_ms=8743 seq=860 ax_mg=68 ay_mg=-22 az_mg=982 gx_mdps=-1427 gy_mdps=496 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8750 sample_ms=8748 seq=863 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8800 sample_ms=8793 seq=865 ax_mg=65 ay_mg=-23 az_mg=981 gx_mdps=-1473 gy_mdps=648 gz_mdps=320 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8800 sample_ms=8798 seq=868 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8850 sample_ms=8843 seq=870 ax_mg=65 ay_mg=-22 az_mg=980 gx_mdps=-1427 gy_mdps=625 gz_mdps=328 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8850 sample_ms=8848 seq=873 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=8900 sample_ms=8893 seq=875 ax_mg=65 ay_mg=-23 az_mg=981 gx_mdps=-1473 gy_mdps=580 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8900 sample_ms=8898 seq=878 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=8900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=8950 sample_ms=8943 seq=880 ax_mg=66 ay_mg=-24 az_mg=981 gx_mdps=-1358 gy_mdps=534 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=8950 sample_ms=8948 seq=883 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9000 sample_ms=8993 seq=885 ax_mg=65 ay_mg=-22 az_mg=979 gx_mdps=-1381 gy_mdps=519 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9000 sample_ms=8998 seq=888 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9050 sample_ms=9043 seq=890 ax_mg=66 ay_mg=-23 az_mg=984 gx_mdps=-1450 gy_mdps=580 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9050 sample_ms=9048 seq=893 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9100 sample_ms=9093 seq=895 ax_mg=63 ay_mg=-26 az_mg=979 gx_mdps=-1435 gy_mdps=526 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9100 sample_ms=9098 seq=898 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9150 sample_ms=9143 seq=900 ax_mg=69 ay_mg=-24 az_mg=974 gx_mdps=-1404 gy_mdps=511 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9150 sample_ms=9148 seq=903 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9200 sample_ms=9193 seq=905 ax_mg=65 ay_mg=-24 az_mg=983 gx_mdps=-1412 gy_mdps=549 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9200 sample_ms=9198 seq=908 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9250 sample_ms=9243 seq=910 ax_mg=67 ay_mg=-24 az_mg=977 gx_mdps=-1374 gy_mdps=564 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9250 sample_ms=9248 seq=913 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9300 sample_ms=9293 seq=915 ax_mg=67 ay_mg=-24 az_mg=981 gx_mdps=-1442 gy_mdps=572 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9300 sample_ms=9298 seq=918 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9350 sample_ms=9343 seq=920 ax_mg=67 ay_mg=-26 az_mg=979 gx_mdps=-1450 gy_mdps=603 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9350 sample_ms=9348 seq=923 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9400 sample_ms=9393 seq=925 ax_mg=66 ay_mg=-25 az_mg=978 gx_mdps=-1404 gy_mdps=618 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9400 sample_ms=9398 seq=928 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9450 sample_ms=9443 seq=930 ax_mg=64 ay_mg=-25 az_mg=977 gx_mdps=-1412 gy_mdps=580 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9450 sample_ms=9448 seq=933 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9500 sample_ms=9493 seq=935 ax_mg=66 ay_mg=-25 az_mg=977 gx_mdps=-1389 gy_mdps=534 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9500 sample_ms=9498 seq=938 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9550 sample_ms=9543 seq=940 ax_mg=69 ay_mg=-21 az_mg=980 gx_mdps=-1465 gy_mdps=610 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9550 sample_ms=9548 seq=943 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9600 sample_ms=9593 seq=945 ax_mg=65 ay_mg=-24 az_mg=971 gx_mdps=-1374 gy_mdps=488 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9600 sample_ms=9598 seq=948 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9650 sample_ms=9643 seq=950 ax_mg=63 ay_mg=-23 az_mg=982 gx_mdps=-1427 gy_mdps=526 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9650 sample_ms=9648 seq=953 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9700 sample_ms=9693 seq=955 ax_mg=65 ay_mg=-26 az_mg=981 gx_mdps=-1381 gy_mdps=549 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9700 sample_ms=9698 seq=958 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9750 sample_ms=9743 seq=960 ax_mg=61 ay_mg=-23 az_mg=982 gx_mdps=-1442 gy_mdps=610 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9750 sample_ms=9748 seq=963 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9800 sample_ms=9793 seq=965 ax_mg=63 ay_mg=-26 az_mg=983 gx_mdps=-1396 gy_mdps=564 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9800 sample_ms=9798 seq=968 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9850 sample_ms=9843 seq=970 ax_mg=68 ay_mg=-24 az_mg=978 gx_mdps=-1458 gy_mdps=580 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9850 sample_ms=9848 seq=973 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=9900 sample_ms=9893 seq=975 ax_mg=67 ay_mg=-25 az_mg=981 gx_mdps=-1396 gy_mdps=557 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9900 sample_ms=9898 seq=978 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=9900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=9950 sample_ms=9943 seq=980 ax_mg=67 ay_mg=-24 az_mg=977 gx_mdps=-1358 gy_mdps=595 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=9950 sample_ms=9948 seq=983 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10000 sample_ms=9993 seq=985 ax_mg=66 ay_mg=-25 az_mg=976 gx_mdps=-1404 gy_mdps=641 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10000 sample_ms=9998 seq=988 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10050 sample_ms=10043 seq=990 ax_mg=66 ay_mg=-23 az_mg=979 gx_mdps=-1496 gy_mdps=618 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10050 sample_ms=10048 seq=993 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10100 sample_ms=10093 seq=995 ax_mg=63 ay_mg=-27 az_mg=977 gx_mdps=-1465 gy_mdps=488 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10100 sample_ms=10098 seq=998 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10150 sample_ms=10143 seq=1000 ax_mg=65 ay_mg=-23 az_mg=974 gx_mdps=-1465 gy_mdps=557 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10150 sample_ms=10148 seq=1003 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10200 sample_ms=10193 seq=1005 ax_mg=67 ay_mg=-24 az_mg=977 gx_mdps=-1412 gy_mdps=473 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10200 sample_ms=10198 seq=1008 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10250 sample_ms=10243 seq=1010 ax_mg=65 ay_mg=-21 az_mg=982 gx_mdps=-1412 gy_mdps=541 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10250 sample_ms=10248 seq=1013 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10300 sample_ms=10293 seq=1015 ax_mg=65 ay_mg=-26 az_mg=980 gx_mdps=-1396 gy_mdps=580 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10300 sample_ms=10298 seq=1018 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10300 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10350 sample_ms=10343 seq=1020 ax_mg=63 ay_mg=-24 az_mg=978 gx_mdps=-1404 gy_mdps=633 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10350 sample_ms=10348 seq=1023 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10400 sample_ms=10393 seq=1025 ax_mg=67 ay_mg=-22 az_mg=976 gx_mdps=-1427 gy_mdps=534 gz_mdps=320 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10400 sample_ms=10398 seq=1028 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10400 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10450 sample_ms=10443 seq=1030 ax_mg=62 ay_mg=-27 az_mg=982 gx_mdps=-1473 gy_mdps=557 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10450 sample_ms=10448 seq=1033 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10500 sample_ms=10493 seq=1035 ax_mg=65 ay_mg=-23 az_mg=975 gx_mdps=-1435 gy_mdps=519 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10500 sample_ms=10498 seq=1038 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10500 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10550 sample_ms=10543 seq=1040 ax_mg=64 ay_mg=-23 az_mg=980 gx_mdps=-1458 gy_mdps=595 gz_mdps=213 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10550 sample_ms=10548 seq=1043 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10600 sample_ms=10593 seq=1045 ax_mg=65 ay_mg=-28 az_mg=980 gx_mdps=-1496 gy_mdps=572 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10600 sample_ms=10598 seq=1048 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10600 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10650 sample_ms=10643 seq=1050 ax_mg=65 ay_mg=-24 az_mg=976 gx_mdps=-1419 gy_mdps=534 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10650 sample_ms=10648 seq=1053 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10700 sample_ms=10693 seq=1055 ax_mg=68 ay_mg=-24 az_mg=975 gx_mdps=-1427 gy_mdps=580 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10700 sample_ms=10698 seq=1058 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10700 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10750 sample_ms=10743 seq=1060 ax_mg=63 ay_mg=-24 az_mg=978 gx_mdps=-1396 gy_mdps=549 gz_mdps=328 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10750 sample_ms=10748 seq=1063 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10800 sample_ms=10793 seq=1065 ax_mg=66 ay_mg=-24 az_mg=977 gx_mdps=-1442 gy_mdps=557 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10800 sample_ms=10798 seq=1068 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10800 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10850 sample_ms=10843 seq=1070 ax_mg=64 ay_mg=-23 az_mg=980 gx_mdps=-1473 gy_mdps=503 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10850 sample_ms=10848 seq=1073 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=10900 sample_ms=10893 seq=1075 ax_mg=68 ay_mg=-25 az_mg=978 gx_mdps=-1435 gy_mdps=526 gz_mdps=328 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10900 sample_ms=10898 seq=1078 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=10900 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=10950 sample_ms=10943 seq=1080 ax_mg=67 ay_mg=-22 az_mg=978 gx_mdps=-1435 gy_mdps=549 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=10950 sample_ms=10948 seq=1083 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11000 sample_ms=10993 seq=1085 ax_mg=63 ay_mg=-23 az_mg=978 gx_mdps=-1442 gy_mdps=580 gz_mdps=312 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11000 sample_ms=10998 seq=1088 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11000 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11050 sample_ms=11043 seq=1090 ax_mg=65 ay_mg=-22 az_mg=977 gx_mdps=-1412 gy_mdps=541 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11050 sample_ms=11048 seq=1093 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11100 sample_ms=11093 seq=1095 ax_mg=67 ay_mg=-23 az_mg=976 gx_mdps=-1473 gy_mdps=580 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11100 sample_ms=11098 seq=1098 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11100 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11150 sample_ms=11143 seq=1100 ax_mg=65 ay_mg=-26 az_mg=973 gx_mdps=-1480 gy_mdps=580 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11150 sample_ms=11148 seq=1103 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11200 sample_ms=11193 seq=1105 ax_mg=63 ay_mg=-25 az_mg=982 gx_mdps=-1404 gy_mdps=541 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11200 sample_ms=11198 seq=1108 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11200 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11251 sample_ms=11243 seq=1110 ax_mg=64 ay_mg=-24 az_mg=981 gx_mdps=-1389 gy_mdps=541 gz_mdps=251 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11251 sample_ms=11248 seq=1113 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11301 sample_ms=11293 seq=1115 ax_mg=63 ay_mg=-21 az_mg=979 gx_mdps=-1396 gy_mdps=541 gz_mdps=244 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11301 sample_ms=11298 seq=1118 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11301 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11351 sample_ms=11343 seq=1120 ax_mg=66 ay_mg=-24 az_mg=979 gx_mdps=-1366 gy_mdps=610 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11351 sample_ms=11348 seq=1123 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11401 sample_ms=11393 seq=1125 ax_mg=65 ay_mg=-23 az_mg=979 gx_mdps=-1458 gy_mdps=526 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11401 sample_ms=11398 seq=1128 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11401 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11451 sample_ms=11443 seq=1130 ax_mg=65 ay_mg=-23 az_mg=979 gx_mdps=-1519 gy_mdps=541 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11451 sample_ms=11448 seq=1133 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11501 sample_ms=11493 seq=1135 ax_mg=68 ay_mg=-23 az_mg=973 gx_mdps=-1465 gy_mdps=610 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11501 sample_ms=11498 seq=1138 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11501 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11551 sample_ms=11543 seq=1140 ax_mg=67 ay_mg=-25 az_mg=978 gx_mdps=-1442 gy_mdps=511 gz_mdps=236 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11551 sample_ms=11548 seq=1143 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11601 sample_ms=11593 seq=1145 ax_mg=66 ay_mg=-25 az_mg=981 gx_mdps=-1488 gy_mdps=541 gz_mdps=290 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11601 sample_ms=11598 seq=1148 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11601 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11651 sample_ms=11643 seq=1150 ax_mg=65 ay_mg=-26 az_mg=976 gx_mdps=-1450 gy_mdps=572 gz_mdps=297 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11651 sample_ms=11648 seq=1153 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11701 sample_ms=11693 seq=1155 ax_mg=67 ay_mg=-24 az_mg=974 gx_mdps=-1458 gy_mdps=595 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11701 sample_ms=11698 seq=1158 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11701 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11751 sample_ms=11743 seq=1160 ax_mg=66 ay_mg=-24 az_mg=976 gx_mdps=-1396 gy_mdps=450 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11751 sample_ms=11748 seq=1163 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11801 sample_ms=11793 seq=1165 ax_mg=65 ay_mg=-24 az_mg=980 gx_mdps=-1480 gy_mdps=603 gz_mdps=259 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11801 sample_ms=11798 seq=1168 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11801 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11851 sample_ms=11843 seq=1170 ax_mg=67 ay_mg=-26 az_mg=982 gx_mdps=-1419 gy_mdps=557 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11851 sample_ms=11848 seq=1173 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=11901 sample_ms=11893 seq=1175 ax_mg=65 ay_mg=-24 az_mg=982 gx_mdps=-1389 gy_mdps=557 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11901 sample_ms=11898 seq=1178 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=11901 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=11951 sample_ms=11943 seq=1180 ax_mg=67 ay_mg=-25 az_mg=980 gx_mdps=-1435 gy_mdps=610 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=11951 sample_ms=11948 seq=1183 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=12001 sample_ms=11993 seq=1185 ax_mg=66 ay_mg=-23 az_mg=978 gx_mdps=-1465 gy_mdps=511 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=12001 sample_ms=11998 seq=1188 dx=0 dy=0 mot=0 squal=0 shutter=0 rawsum=0 rawmin=0 rawmax=0 obs=0x00 status=NO_TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=12001 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=12051 sample_ms=12043 seq=1190 ax_mg=68 ay_mg=-24 az_mg=981 gx_mdps=-1419 gy_mdps=526 gz_mdps=297 status=OK id=0x68 config=OK errors=0

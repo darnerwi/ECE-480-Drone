@@ -1,0 +1,11 @@
+TOF SPI scope image: no measurement is started; not a HAL validation.
+TOF diagnostic SPI clock: 2000000 Hz
+TOF GPIO captures=1 events=3 (bit7=read, bit4=value, low nibble=SDK pin)
+TOF GPIO trace[0]=101211
+TOF GPIO levels: IDR bits 0=CLK 1=CS 2=MOSI 3=MISO 4=IRQ
+TOF GPIO levels[0]=1F1F1F
+TOF SPI trace[1] n=2 status=0 remaining=0/0 tx=1012 rx=FFFF
+TOF SPI trace[2] n=3 status=0 remaining=0/0 tx=12002B rx=FFFFFF
+TOF SPI trace[3] n=400 status=0 remaining=0/0 tx=1E0001001E0405081E080910 rx=FFFFFFFFFFFFFFFFFFFFFFFF
+TOF SPI trace[4] n=400 status=0 remaining=0/0 tx=1E0001001E0405081E080910 rx=FFFFFFFFFFFFFFFFFFFFFFFF
+TOF SPI scope burst finished: transport=0. This is not a HAL pass.

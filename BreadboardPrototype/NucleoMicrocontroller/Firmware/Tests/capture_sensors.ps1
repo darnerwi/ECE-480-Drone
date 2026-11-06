@@ -3,7 +3,7 @@ param(
     [ValidateRange(1, 3600)][int]$Seconds = 30,
     [string]$OutputPath,
     [switch]$Quiet,
-    [ValidateSet('ALL', 'IMU', 'FLOW')][string]$Sensor = 'ALL',
+    [ValidateSet('ALL', 'IMU', 'FLOW', 'TOF')][string]$Sensor = 'ALL',
     [ValidateRange(1, 20)][int]$DisplayHz = 1,
     [switch]$Compact
 )

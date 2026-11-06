@@ -1,0 +1,28 @@
+TOF HAL verification image: normal ranging is not started.
+TOF HAL diagnostic SPI clock: 2000000 Hz
+TOF HAL diagnostic GPIO delay: 50 us
+########################################################
+#   Running HAL Verification Test - v1.4
+########################################################
+- SPI Slave: 1 
+
+1 > Timer Plausibility Test
+1 > PASS
+
+2 > Timer Wraparound Test
+2 > PASS
+
+3 > SPI Connection Test
+ERROR: SPI connection test failed!
+Verification of read data is invalid!
+read_data[1] = 255, but expected was 1
+########################################################
+#   FAIL: HAL Verification Test finished with error -1!
+########################################################
+
+TOF GPIO captures=0 events=0 (bit7=read, bit4=value, low nibble=SDK pin)
+TOF GPIO levels: IDR bits 0=CLK 1=CS 2=MOSI 3=MISO 4=IRQ
+TOF SPI trace[1] n=17 status=0 remaining=0/0 tx=040102030405060708090A0B rx=FFFFFFFFFFFFFFFFFFFFFFFF
+TOF SPI trace[2] n=17 status=0 remaining=0/0 tx=040000000000000000000000 rx=FFFFFFFFFFFFFFFFFFFFFFFF
+
+TOF HAL verification finished: sdk=-1. Power off after recording results.

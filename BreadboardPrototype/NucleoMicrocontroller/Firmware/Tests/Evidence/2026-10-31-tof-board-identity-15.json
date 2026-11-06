@@ -1,0 +1,38 @@
+﻿{
+    "recordedUtc":  "2026-10-31T17:44:16.9553879Z",
+    "context":  "User moved USB from another PC to this computer; physical scope output remains to be confirmed.",
+    "boardName":  "NUCLEO-F103RB",
+    "stLinkSerial":  "0671FF495786534867181650",
+    "usbProbeEnumeration":  "STM32CubeProgrammer -l stlink reported the matching NUCLEO-F103RB probe during this session.",
+    "serialPort":  "COM11",
+    "windowsSerialDevice":  "\\Device\\USBSER000",
+    "windowsUsbInterface":  "USB\\VID_0483\u0026PID_374B\u0026MI_02\\6\u002698e155d\u00260\u00260002",
+    "windowsFriendlyName":  "STMicroelectronics STLink Virtual COM Port (COM11)",
+    "stm32DeviceId":  "0x410",
+    "stm32UidWords":  [
+                          "0x0669FF32",
+                          "0x32534130",
+                          "0x43015533"
+                      ],
+    "uidRegisterAddress":  "0x1FFFF7E8",
+    "flashReadbackAddress":  "0x08000000",
+    "flashReadbackBytes":  60816,
+    "expectedElf":  "build/TofHE/tof_hal_verify.elf",
+    "expectedElfSha256":  "d41491cca8bc24cd31b60611a97e6fcb13a3576959b5a91d68c6022db360e5e8",
+    "expectedFlashSha256":  "5a094de82ca70a4f58fc67ceb3123e135b7bccdc643eaf45c22db4c1e5a77a0b",
+    "readbackFlashSha256":  "5a094de82ca70a4f58fc67ceb3123e135b7bccdc643eaf45c22db4c1e5a77a0b",
+    "flashMatches":  true,
+    "commandsUsed":  [
+                         "ST-LINK USB enumeration",
+                         "SWD HOTPLUG flash and UID reads",
+                         "UART L then U; queued input discarded before L"
+                     ],
+    "serialOpenedUtc":  "2026-10-31T17:43:14.6015203Z",
+    "gpioOnlyTranscript":  "2026-10-31-tof-timer-start-15.log",
+    "gpioOnlyTranscriptSha256":  "d5243bb724a7dc387746f631eee8b1367ac87bef2e52e117a82241438a391130",
+    "observedUartResult":  "Fresh L initialization and U CS-HIGH acknowledgements, status=0. No SPI frame or measurement was started.",
+    "scopeResult":  "Pending user observation",
+    "fullHalRerun":  false,
+    "normalRangingStarted":  false,
+    "limitation":  "Readback and current USB/UART observations establish current device state; they do not retroactively establish the physical-board association of attempt 14 or certify optical safety."
+}

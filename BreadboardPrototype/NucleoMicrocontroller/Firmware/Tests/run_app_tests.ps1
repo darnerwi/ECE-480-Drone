@@ -22,9 +22,10 @@ $busFake = Join-Path $PSScriptRoot 'FakeImuBus.cpp'
 $imuTests = Join-Path $PSScriptRoot 'Mpu6050Tests.cpp'
 $flowSource = Join-Path $firmwareRoot 'App/Src/Paw3902.cpp'
 $flowFake = Join-Path $PSScriptRoot 'FakeFlowBus.cpp'
+$tofFake = Join-Path $PSScriptRoot 'FakeAfbrS50.cpp'
 $compile = 'cl.exe /nologo /std:c++17 /W4 /WX /EHsc /I"' + $fakeIncludes + '" /I"' + $appIncludes + '" '
 $common = '"' + $imuSource + '" "' + $busFake + '" '
-$command = 'call "' + $devCommand + '" -no_logo -arch=x64 && ' + $compile + $common + '"' + $flowSource + '" "' + $flowFake + '" "' + $appSource + '" "' + $testSource + '" /Fe:AppTests.exe /link /INCREMENTAL:NO && AppTests.exe && ' + $compile + $common + '"' + $imuTests + '" /Fe:Mpu6050Tests.exe /link /INCREMENTAL:NO && Mpu6050Tests.exe'
+$command = 'call "' + $devCommand + '" -no_logo -arch=x64 && ' + $compile + $common + '"' + $flowSource + '" "' + $flowFake + '" "' + $tofFake + '" "' + $appSource + '" "' + $testSource + '" /Fe:AppTests.exe /link /INCREMENTAL:NO && AppTests.exe && ' + $compile + $common + '"' + $imuTests + '" /Fe:Mpu6050Tests.exe /link /INCREMENTAL:NO && Mpu6050Tests.exe'
 
 Push-Location -LiteralPath $outputDir
 try {

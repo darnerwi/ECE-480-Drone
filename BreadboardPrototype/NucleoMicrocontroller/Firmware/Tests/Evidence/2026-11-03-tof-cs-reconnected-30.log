@@ -1,0 +1,3 @@
+
+TOF pin-high check: GPIO only; no SPI frame or measurement.
+TOF pins HIGH: SCK/MOSI/CS held HIGH; MISO/IRQ remain inputs. S sends SPI burst; U releases.

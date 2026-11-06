@@ -1,4 +1,30 @@
-# NUCLEO-F103RB MPU6050 and PAW3902 serial verification
+# NUCLEO-F103RB three-sensor prototype
+
+**Current status, 2026-11-05:** the active source is the unmodified working
+`nickb575/Opflow-test` branch `all-three-sensor-test`, commit `7c5bcfc`.
+Debug and Release build; all 26 native scenarios pass. A fresh capture from
+the already-running board produced 300 ToF `RANGING` and 300 IMU `OK` lines
+with zero reported errors in 30 seconds. Flow currently reads identity
+`0x00`; distance accuracy was not verified in the covered setup. No image
+was flashed or reset during this import.
+
+See [the import and verification report](TOF_UPSTREAM_IMPORT_2026-11-05.md)
+for exact provenance, memory usage, known limitations, and backup paths.
+All three UART prefixes publish at 10 Hz. From this directory, use:
+
+```powershell
+.\Tests\capture_sensors.ps1 -Port COM11 -Seconds 3600 -DisplayHz 2
+```
+
+Terminal updates are limited to once every 0.5 seconds per sensor; all
+received lines are logged. A future flash requires a full MCU **and sensor**
+power cycle because of the upstream reset limitation. The running stream
+can be read without resetting. Keep the beam contained.
+
+The earlier two-sensor notes below are historical; their 20 Hz output,
+test count, no-heap statement and hardware status do not describe this import.
+
+---
 
 Open this **Firmware** folder in VS Code to edit and build the team-repository version on `feature/uart-bringup`. The older CubeMX project outside the repository is a separate copy.
 

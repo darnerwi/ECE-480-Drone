@@ -1,0 +1,34 @@
+TOF HAL verification image: normal ranging is not started.
+TOF HAL diagnostic SPI clock: 1000000 Hz
+########################################################
+#   Running HAL Verification Test - v1.4
+########################################################
+- SPI Slave: 1 
+
+1 > Timer Plausibility Test
+1 > PASS
+
+2 > Timer Wraparound Test
+2 > PASS
+
+3 > SPI Connection Test
+3 > PASS
+
+4 > SPI Maximum Data Length Test
+ERROR: SPI maximum data length test failed!
+Verification of read data is invalid at byte 0!
+ - expected: 0x000100
+ - actual:   0x000000
+########################################################
+#   FAIL: HAL Verification Test finished with error -1!
+########################################################
+
+TOF GPIO captures=0 events=0 (bit7=read, bit4=value, low nibble=SDK pin)
+TOF SPI trace[1] n=17 status=0 remaining=0/0 tx=040102030405060708090A0B rx=000000000000000000000000
+TOF SPI trace[2] n=17 status=0 remaining=0/0 tx=040000000000000000000000 rx=000102030405060708090A0B
+TOF SPI trace[3] n=2 status=0 remaining=0/0 tx=1012 rx=0012
+TOF SPI trace[4] n=3 status=0 remaining=0/0 tx=12002B rx=00004B
+TOF SPI trace[5] n=400 status=0 remaining=0/0 tx=1E0001001E0405081E080910 rx=000000000078380000000000
+TOF SPI trace[6] n=400 status=0 remaining=0/0 tx=1E0001001E0405081E080910 rx=000000000000000000000000
+
+TOF HAL verification finished: sdk=-1. Power off after recording results.

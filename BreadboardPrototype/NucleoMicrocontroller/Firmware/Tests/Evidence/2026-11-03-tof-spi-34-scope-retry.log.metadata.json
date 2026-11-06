@@ -1,0 +1,47 @@
+{
+    "schemaVersion":  1,
+    "identityNote":  "Windows registry associations and received serial text are not authenticated proof of physical board identity.",
+    "port":  "COM11",
+    "baudRate":  115200,
+    "dataBits":  8,
+    "parity":  "None",
+    "stopBits":  "One",
+    "mode":  "SPI",
+    "openedUtc":  "2026-11-03T20:56:14.3415427Z",
+    "command":  "S",
+    "commandSentUtc":  "2026-11-03T20:56:14.4990918Z",
+    "inputDiscardedBeforeCommand":  true,
+    "firstReceivedLine":  {
+                              "utc":  "2026-11-03T20:56:14.5110706Z",
+                              "text":  ""
+                          },
+    "lastReceivedLine":  {
+                             "utc":  "2026-11-03T20:56:14.5675694Z",
+                             "text":  "TOF SPI scope burst finished: transport=0. This is not a HAL pass."
+                         },
+    "receivedLineCount":  12,
+    "completedUtc":  "2026-11-03T20:56:14.6809523Z",
+    "completion":  "completed",
+    "headerSeen":  true,
+    "result":  0,
+    "captureError":  null,
+    "rawLogPath":  "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-11-03-tof-spi-34-scope-retry.log",
+    "rawLogSha256":  "93dea989ac6ee2c183a79b724a38d467d3cc82fa6cac390834706161c1e746c2",
+    "registryMappings":  {
+                             "serialComm":  [
+                                                {
+                                                    "deviceName":  "\\Device\\USBSER000",
+                                                    "portName":  "COM11"
+                                                }
+                                            ],
+                             "usbDeviceParameters":  [
+                                                         {
+                                                             "registryPath":  "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_0483\u0026PID_374B\u0026MI_02\\6\u002698e155d\u00260\u00260002\\Device Parameters",
+                                                             "portName":  "COM11"
+                                                         }
+                                                     ],
+                             "queryErrors":  [
+                                                 "USB Enum: 96 registry entries could not be read."
+                                             ]
+                         }
+}

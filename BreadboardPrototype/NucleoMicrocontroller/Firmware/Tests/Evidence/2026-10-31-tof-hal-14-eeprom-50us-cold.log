@@ -1,0 +1,75 @@
+TOF HAL verification image: normal ranging is not started.
+TOF HAL diagnostic SPI clock: 2000000 Hz
+TOF HAL diagnostic GPIO delay: 50 us
+########################################################
+#   Running HAL Verification Test - v1.4
+########################################################
+- SPI Slave: 1 
+
+1 > Timer Plausibility Test
+1 > PASS
+
+2 > Timer Wraparound Test
+2 > PASS
+
+3 > SPI Connection Test
+3 > PASS
+
+4 > SPI Maximum Data Length Test
+4 > PASS
+
+5 > GPIO Interrupt Test
+5 > PASS
+
+6 > GPIO Mode Test
+EEPROM Readout succeeded!
+- Module: 3
+- Device ID: 207614
+6 > PASS
+
+7 > Lifetime Counter Timer (LTC) Test
+RCOTrim = -13
++-------+---------+------------+
+| count | samples | elapsed us |
++-------+---------+------------+
+|     1 |     100 |      11480 |
+|     2 |     200 |      21860 |
+|     3 |     300 |      31620 |
+|     4 |     400 |      42140 |
+|     5 |     500 |      52640 |
+|     6 |     600 |      63180 |
+|     7 |     700 |      73720 |
+|     8 |     800 |      84220 |
+|     9 |     900 |      94740 |
+|    10 |    1000 |     105260 |
++-------+---------+------------+
+Linear Regression: y(x) = 1043E-7 sec * x + 6706E-7 sec
+7 > PASS
+
+8 > Periodic Interrupt Timer (PIT) Test
+8 > SKIPPED (PIT is not implemented)
+
+9 > SPI Interrupt Test
+ .1 >> SPI Transfer from SPI Interrupt Test
+Invoking SPI transfer from task level...
+Invoking SPI transfer from SPI interrupt callback...
+Verify read data...
+ .1 >> PASS
+
+ .2 >> SPI Transfer from GPIO Interrupt Test
+Invoking SPI transfer from GPIO interrupt callback...
+Invoking SPI transfer from SPI interrupt callback...
+Verify read data...
+ .2 >> PASS
+
+ .3 >> SPI Transfer from PIT Interrupt Test
+ .3 >> SKIPPED (PIT is not implemented)
+
+9 > PASS
+
+########################################################
+#   PASS: HAL Verification Test finished successfully!
+########################################################
+
+
+TOF HAL verification finished: sdk=0. Power off after recording results.

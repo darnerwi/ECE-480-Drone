@@ -1,0 +1,47 @@
+{
+    "schemaVersion":  1,
+    "identityNote":  "Windows registry associations and received serial text are not authenticated proof of physical board identity.",
+    "port":  "COM11",
+    "baudRate":  115200,
+    "dataBits":  8,
+    "parity":  "None",
+    "stopBits":  "One",
+    "mode":  "HAL",
+    "openedUtc":  "2026-10-31T19:43:21.8978006Z",
+    "command":  "H",
+    "commandSentUtc":  "2026-10-31T19:43:22.0737741Z",
+    "inputDiscardedBeforeCommand":  true,
+    "firstReceivedLine":  {
+                              "utc":  "2026-10-31T19:43:22.0887724Z",
+                              "text":  ""
+                          },
+    "lastReceivedLine":  {
+                             "utc":  "2026-10-31T19:43:24.2026624Z",
+                             "text":  "TOF HAL verification finished: sdk=-1. Power off after recording results."
+                         },
+    "receivedLineCount":  29,
+    "completedUtc":  "2026-10-31T19:43:24.3185059Z",
+    "completion":  "completed",
+    "headerSeen":  true,
+    "result":  -1,
+    "captureError":  null,
+    "rawLogPath":  "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-10-31-tof-hal-20-new-breakout-hse.log",
+    "rawLogSha256":  "4a9e2caa1a3518749e309e7cdaa4a1fde8cef313996092f0e6ce8d9cc9183def",
+    "registryMappings":  {
+                             "serialComm":  [
+                                                {
+                                                    "deviceName":  "\\Device\\USBSER000",
+                                                    "portName":  "COM11"
+                                                }
+                                            ],
+                             "usbDeviceParameters":  [
+                                                         {
+                                                             "registryPath":  "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Enum\\USB\\VID_0483\u0026PID_374B\u0026MI_02\\6\u002698e155d\u00260\u00260002\\Device Parameters",
+                                                             "portName":  "COM11"
+                                                         }
+                                                     ],
+                             "queryErrors":  [
+                                                 "USB Enum: 88 registry entries could not be read."
+                                             ]
+                         }
+}

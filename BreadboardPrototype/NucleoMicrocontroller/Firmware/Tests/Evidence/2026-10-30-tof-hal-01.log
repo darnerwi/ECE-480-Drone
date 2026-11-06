@@ -1,0 +1,22 @@
+TOF HAL verification image: normal ranging is not started.
+########################################################
+#   Running HAL Verification Test - v1.4
+########################################################
+- SPI Slave: 1 
+
+1 > Timer Plausibility Test
+1 > PASS
+
+2 > Timer Wraparound Test
+2 > PASS
+
+3 > SPI Connection Test
+ERROR: SPI connection test failed!
+Verification of read data is invalid!
+read_data[1] = 0, but expected was 1
+########################################################
+#   FAIL: HAL Verification Test finished with error -1!
+########################################################
+
+
+TOF HAL verification finished: sdk=-1. Power off after recording results.

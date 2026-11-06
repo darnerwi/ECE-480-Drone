@@ -20,7 +20,7 @@ def summarize(path, stats_seconds):
     malformed = 0
     other_sensor_lines = 0
     for line in path.read_text(encoding="utf-8-sig").splitlines():
-        if line.startswith("FLOW "):
+        if line.startswith(("FLOW ", "TOF ")):
             other_sensor_lines += 1
             continue
         if not line.startswith("IMU "):

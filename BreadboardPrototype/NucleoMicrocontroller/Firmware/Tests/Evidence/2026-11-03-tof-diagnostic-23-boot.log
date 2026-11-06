@@ -1,0 +1,19 @@
+IMU t_ms=452232 sample_ms=452224 seq=45129 ax_mg=83 ay_mg=-36 az_mg=980 gx_mdps=-1427 gy_mdps=572 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=452232 sample_ms=452230 seq=45211 dx=0 dy=0 mot=0 squal=90 shutter=64 rawsum=107 rawmin=141 rawmax=198 obs=0xBF status=TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=452282 sample_ms=452274 seq=45134 ax_mg=83 ay_mg=-36 az_mg=978 gx_mdps=-1412 gy_mdps=557 gz_mdps=274 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=452282 sample_ms=452280 seq=45216 dx=0 dy=-10 mot=1 squal=49 shutter=51 rawsum=148 rawmin=195 rawmax=255 obs=0xBF status=TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=452282 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=452332 sample_ms=452324 seq=45139 ax_mg=84 ay_mg=-32 az_mg=982 gx_mdps=-1442 gy_mdps=587 gz_mdps=282 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=452332 sample_ms=452330 seq=45221 dx=0 dy=0 mot=0 squal=102 shutter=45 rawsum=119 rawmin=156 rawmax=224 obs=0xBF status=TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+IMU t_ms=452382 sample_ms=452374 seq=45144 ax_mg=82 ay_mg=-38 az_mg=979 gx_mdps=-1381 gy_mdps=572 gz_mdps=305 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=452382 sample_ms=452380 seq=45226 dx=7 dy=1 mot=1 squal=60 shutter=55 rawsum=88 rawmin=119 rawmax=165 obs=0xBF status=TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+TOF t_ms=452382 seq=0 status=DISABLED sdk=-1000 errors=0
+IMU t_ms=452433 sample_ms=452424 seq=45149 ax_mg=81 ay_mg=-37 az_mg=979 gx_mdps=-1389 gy_mdps=587 gz_mdps=267 status=OK id=0x68 config=OK errors=0
+FLOW t_ms=452433 sample_ms=452430 seq=45231 dx=-2 dy=0 mot=1 squal=98 shutter=64 rawsum=120 rawmin=156 rawmax=225 obs=0xBF status=TRACKING id=0x49 rev=0x01 inv=0xB6 errors=0
+
+TOF HAL diagnostic ready: keep beam contained.
+Power-cycle MCU and sensor together, then send H once to run HAL tests.
+S sends one SPI-only scope burst without starting measurements.
+L holds SCK HIGH and CS LOW for a meter check; U restores CS HIGH.
+E probes external-clock readiness without ToF access or a clock-source change.
+Normal ranging is disabled. MCU reset alone is not a sensor power cycle.

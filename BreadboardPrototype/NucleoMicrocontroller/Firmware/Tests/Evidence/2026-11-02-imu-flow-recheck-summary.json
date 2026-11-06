@@ -1,0 +1,72 @@
+{
+    "test_date":  "2026-11-02",
+    "board":  "NUCLEO-F103RB",
+    "stlink_serial":  "0671FF495786534867181650",
+    "port":  "COM11",
+    "duration_seconds":  30.02,
+    "firmware_preset":  "Debug",
+    "tof_enable_ranging":  false,
+    "firmware_sha256":  "B30E80F66B4DAF039A97F1D62BD3321D6A1C9C249B28B818DDBA6BD636121121",
+    "raw_capture":  "Tests\\Evidence\\2026-11-02-imu-flow-recheck-30s.log",
+    "raw_sha256":  "87C975C59C51EB6244F5B5851B87A266CFF511F38F84CBBF863860ADF87DA78A",
+    "results":  [
+                    {
+                        "sensor":  "IMU",
+                        "records":  600,
+                        "statuses":  [
+                                         {
+                                             "Name":  "OK",
+                                             "Count":  600
+                                         }
+                                     ],
+                        "ids":  [
+                                    "0x68"
+                                ],
+                        "max_errors":  0,
+                        "timestamp_violations":  0,
+                        "sequence_violations":  0,
+                        "first_sequence":  "714",
+                        "last_sequence":  "3704",
+                        "max_sample_age_ms":  11
+                    },
+                    {
+                        "sensor":  "FLOW",
+                        "records":  600,
+                        "statuses":  [
+                                         {
+                                             "Name":  "TRACKING",
+                                             "Count":  600
+                                         }
+                                     ],
+                        "ids":  [
+                                    "0x49"
+                                ],
+                        "max_errors":  0,
+                        "timestamp_violations":  0,
+                        "sequence_violations":  0,
+                        "first_sequence":  "713",
+                        "last_sequence":  "3708",
+                        "max_sample_age_ms":  6
+                    },
+                    {
+                        "sensor":  "TOF",
+                        "records":  300,
+                        "statuses":  [
+                                         {
+                                             "Name":  "DISABLED",
+                                             "Count":  300
+                                         }
+                                     ],
+                        "ids":  [
+
+                                ],
+                        "max_errors":  0,
+                        "timestamp_violations":  0,
+                        "sequence_violations":  0,
+                        "first_sequence":  "0",
+                        "last_sequence":  "0",
+                        "max_sample_age_ms":  null
+                    }
+                ],
+    "physical_motion_validation":  "No controlled direction or axis stimulus recorded during this capture."
+}

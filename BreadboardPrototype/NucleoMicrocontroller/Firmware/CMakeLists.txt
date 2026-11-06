@@ -43,6 +43,7 @@ add_subdirectory(cmake/stm32cubemx)
 # Link directories setup
 target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user defined library search paths
+    Drivers/AFBR-S50/Lib
 )
 
 # Add sources to executable
@@ -52,11 +53,17 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     App/Src/ImuBus.cpp
     App/Src/Paw3902.cpp
     App/Src/FlowBus.cpp
+    App/Src/AfbrS50.cpp
+    App/Src/TofHw.c
+    App/Src/s2pi.c
+    App/Src/timer.c
+    App/Src/irq.c
 )
 
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     App/Inc
+    Drivers/AFBR-S50/Include
 )
 
 # Add project symbols (macros)
@@ -72,4 +79,5 @@ target_link_libraries(${CMAKE_PROJECT_NAME}
     stm32cubemx
 
     # Add user defined libraries
+    afbrs50_m3
 )
