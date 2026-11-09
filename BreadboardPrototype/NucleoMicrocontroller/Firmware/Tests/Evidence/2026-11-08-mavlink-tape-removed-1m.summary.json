@@ -1,0 +1,68 @@
+{
+  "elapsed_s": 15.01140699989628,
+  "expected_source": "1/200",
+  "message_counts": {
+    "SCALED_IMU": 149,
+    "OPTICAL_FLOW_RAD": 149,
+    "DISTANCE_SENSOR": 149,
+    "HEARTBEAT": 15
+  },
+  "estimated_rates_hz": {
+    "SCALED_IMU": 9.987745373838314,
+    "OPTICAL_FLOW_RAD": 9.987710392257622,
+    "DISTANCE_SENSOR": 9.987853824981201,
+    "HEARTBEAT": 0.9987839235003386
+  },
+  "missing_message_types": [],
+  "other_source_counts": {},
+  "problems": {
+    "estimated_missing_packets": 0,
+    "flow_quality_zero": 99
+  },
+  "flow_integration_us": {
+    "count": 149,
+    "min": 100000,
+    "max": 100000,
+    "mean": 100000.0,
+    "rms": 100000.0
+  },
+  "distance": {
+    "valid_metres": {
+      "count": 149,
+      "min": 3.19,
+      "max": 3.19,
+      "mean": 3.189999999999998,
+      "rms": 3.189999999999997
+    },
+    "unknown_quality_records": 0,
+    "tape_check": "OUTSIDE_TOLERANCE",
+    "expected_metres": 1.0,
+    "tolerance_metres": 0.05,
+    "errors_metres": {
+      "count": 149,
+      "min": 2.19,
+      "max": 2.19,
+      "mean": 2.189999999999998,
+      "rms": 2.190000000000003
+    },
+    "readings_within_tolerance": 0
+  },
+  "sensor_checks": {
+    "flow": "VALID_FLOW_SEEN",
+    "range": "VALID_RANGE_SEEN",
+    "imu": "IMU_MESSAGES_SEEN"
+  },
+  "rotation": {
+    "state": "NOT_REQUESTED"
+  },
+  "scope": "Protocol and bench metrics only. No optical-safety or flight-readiness certification.",
+  "raw_bytes": 20134,
+  "bad_data_records": 11,
+  "discarded_bytes": 50,
+  "crc_failures": 1,
+  "ascii_sensor_output_seen": false,
+  "interrupted": false,
+  "error": null,
+  "jsonl": "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-11-08-mavlink-tape-removed-1m.jsonl",
+  "raw": "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-11-08-mavlink-tape-removed-1m.mavlink"
+}

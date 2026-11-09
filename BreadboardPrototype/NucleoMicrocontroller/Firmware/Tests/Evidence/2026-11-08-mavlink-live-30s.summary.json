@@ -1,0 +1,58 @@
+{
+  "elapsed_s": 30.008275300031528,
+  "expected_source": "1/200",
+  "message_counts": {
+    "SCALED_IMU": 299,
+    "OPTICAL_FLOW_RAD": 299,
+    "HEARTBEAT": 30
+  },
+  "estimated_rates_hz": {
+    "SCALED_IMU": 9.98764662178193,
+    "OPTICAL_FLOW_RAD": 9.987645349714233,
+    "HEARTBEAT": 0.9987541919046523
+  },
+  "missing_message_types": [
+    "DISTANCE_SENSOR"
+  ],
+  "other_source_counts": {},
+  "problems": {
+    "estimated_missing_packets": 0,
+    "flow_quality_zero": 149
+  },
+  "flow_integration_us": {
+    "count": 299,
+    "min": 100000,
+    "max": 100000,
+    "mean": 100000.0,
+    "rms": 100000.0
+  },
+  "distance": {
+    "valid_metres": {
+      "count": 0,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "rms": null
+    },
+    "unknown_quality_records": 0,
+    "tape_check": "NOT_REQUESTED"
+  },
+  "sensor_checks": {
+    "flow": "VALID_FLOW_SEEN",
+    "range": "NO_VALID_RANGE",
+    "imu": "IMU_MESSAGES_SEEN"
+  },
+  "rotation": {
+    "state": "NOT_REQUESTED"
+  },
+  "scope": "Protocol and bench metrics only. No optical-safety or flight-readiness certification.",
+  "raw_bytes": 25150,
+  "bad_data_records": 0,
+  "discarded_bytes": 0,
+  "crc_failures": 0,
+  "ascii_sensor_output_seen": false,
+  "interrupted": false,
+  "error": null,
+  "jsonl": "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-11-08-mavlink-live-30s.jsonl",
+  "raw": "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-11-08-mavlink-live-30s.mavlink"
+}

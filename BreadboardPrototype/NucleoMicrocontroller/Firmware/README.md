@@ -1,5 +1,26 @@
 # NUCLEO-F103RB three-sensor prototype
 
+**MAVLink update, 2026-11-08:** the connected board now runs the `MavlinkRelease`
+image. Native MAVLink 2 on COM11/115200 was verified with pymavlink: 299 flow,
+299 IMU and 30 heartbeat packets in 30 seconds, with no CRC errors or packet
+loss. After removal of covering tape, a 15-second capture decoded 149 messages
+from each sensor plus 15 heartbeats; ToF consistently reported 3.19 m. Actual
+tape-measure distance and controlled rotation checks remain pending. That
+second capture had one startup CRC rejection during initial synchronization.
+See [MAVLink connection, commands and bench demo](MAVLINK_BRINGUP.md).
+
+From the repository root, use:
+
+```powershell
+.\BreadboardPrototype\NucleoMicrocontroller\Firmware\Tests\capture_mavlink.ps1 -Port COM11 -Seconds 3600 -DisplayHz 2
+```
+
+The text-output build and its capture command below remain available as the
+default Debug/Release configuration. They do not decode the binary image now
+running on the board. The November 5 import snapshot below is historical.
+
+---
+
 **Current status, 2026-11-05:** the active source is the unmodified working
 `nickb575/Opflow-test` branch `all-three-sensor-test`, commit `7c5bcfc`.
 Debug and Release build; all 26 native scenarios pass. A fresh capture from

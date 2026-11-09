@@ -240,9 +240,11 @@ void AfbrS50::Service(uint32_t nowMs)
     /* Amplitude is UQ12.4, so sixteen LSB per unit. */
     sample_.amplitude = static_cast<uint32_t>(g_results.Bin.Amplitude) / 16U;
     sample_.quality = g_results.Bin.SignalQuality;
+    sample_.sdkStatus = static_cast<int32_t>(g_results.Status);
     sample_.valid = true;
     /* Amplitude of zero is the documented "no valid result" marker. */
-    sample_.rangeValid = (g_results.Bin.Amplitude != 0U);
+    sample_.rangeValid = g_results.Status == STATUS_OK &&
+                         g_results.Bin.Amplitude != 0U && sample_.quality > 1U;
 
     lastSampleMs_ = nowMs;
     health_.status = TofStatus::Ready;

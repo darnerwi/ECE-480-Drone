@@ -5,7 +5,14 @@
 #include "FlowBus.h"
 #include "AfbrS50.h"
 #include "main.h"
+#ifndef TELEMETRY_MAVLINK
+#define TELEMETRY_MAVLINK 0
+#endif
+#if TELEMETRY_MAVLINK
+#include "MavlinkTelemetry.h"
+#else
 #include <cstdio>
+#endif
 
 extern "C" {
 extern UART_HandleTypeDef huart2;
@@ -33,7 +40,12 @@ namespace {
 /* 10 Hz. At 20 Hz the IMU+FLOW+TOF lines exceed 115200 baud. */
 constexpr uint32_t kUartPeriodMs = 100U;
 constexpr uint32_t kTransmitTimeoutMs = 100U;
+#if TELEMETRY_MAVLINK
+char uartMessage[MavlinkTelemetry::kMaxPacketBytes] = {};
+MavlinkTelemetry telemetry;
+#else
 char uartMessage[768] = {};
+#endif
 Mpu6050 imu;
 Paw3902 flow;
 AfbrS50 tof;
@@ -91,6 +103,17 @@ void StartTransmit(uint32_t nowCycles, uint32_t nowMs)
   }
 
   /* Format only while idle. IRQ transmission owns this buffer until completion. */
+#if TELEMETRY_MAVLINK
+  const size_t length = telemetry.Encode(reinterpret_cast<uint8_t*>(uartMessage),
+      sizeof(uartMessage), nowMs, imu.Latest(), imu.Fresh(nowMs), tof.Latest(),
+      tof.Fresh(nowMs) && tof.Health().status == TofStatus::Ready);
+  if (length == 0U || length > sizeof(uartMessage))
+  {
+    ++UartErrorCount;
+    UartStatus = HAL_ERROR;
+    return;
+  }
+#else
   const ImuSample& sample = imu.Latest();
   const ImuHealth& health = imu.Health();
   int length;
@@ -202,6 +225,7 @@ void StartTransmit(uint32_t nowCycles, uint32_t nowMs)
     return;
   }
   length += tofLength;
+#endif
   const InterruptLock lock;
   transmitStartCycles = nowCycles;
   transmitActive = true;
@@ -235,6 +259,9 @@ extern "C" void App_Init(void)
   lastUartCycles = DWT->CYCCNT;
   previousCycles = lastUartCycles;
   elapsedMs = 0U;
+#if TELEMETRY_MAVLINK
+  telemetry.Reset(0U);
+#endif
   leftoverCycles = 0U;
   cyclesPerMs = SystemCoreClock / 1000U;
   LastHalTick = HAL_GetTick();
@@ -260,6 +287,10 @@ extern "C" void App_Task(void)
   imu.Service(nowMs);
   flow.Service(nowMs);
   tof.Service(nowMs);
+#if TELEMETRY_MAVLINK
+  /* Observe every acquired sample, not just the 10 Hz transmission snapshot. */
+  telemetry.Observe(nowMs, imu.Latest(), imu.Fresh(nowMs), flow.Latest(), flow.Fresh(nowMs));
+#endif
   ImuSampleCount = imu.Health().samples;
   ImuErrorCount = imu.Health().errors;
   ImuStatusCode = static_cast<uint32_t>(imu.Health().status);

@@ -7,7 +7,7 @@
             "generator": "Ninja",
             "binaryDir": "${sourceDir}/build/${presetName}",
             "toolchainFile": "${sourceDir}/cmake/gcc-arm-none-eabi.cmake",
-            "cacheVariables": {}
+            "cacheVariables": { "TELEMETRY_MAVLINK": "OFF" }
         },
         {
             "name": "Debug",
@@ -22,6 +22,18 @@
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release"
             }
+        },
+        {
+            "name": "MavlinkDebug",
+            "inherits": "Debug",
+            "binaryDir": "${sourceDir}/build/MavDbg",
+            "cacheVariables": { "TELEMETRY_MAVLINK": "ON" }
+        },
+        {
+            "name": "MavlinkRelease",
+            "inherits": "Release",
+            "binaryDir": "${sourceDir}/build/MavRel",
+            "cacheVariables": { "TELEMETRY_MAVLINK": "ON" }
         }
     ],
     "buildPresets": [
@@ -32,6 +44,14 @@
         {
             "name": "Release",
             "configurePreset": "Release"
+        },
+        {
+            "name": "MavlinkDebug",
+            "configurePreset": "MavlinkDebug"
+        },
+        {
+            "name": "MavlinkRelease",
+            "configurePreset": "MavlinkRelease"
         },
         {
             "name": "Debug_Build",

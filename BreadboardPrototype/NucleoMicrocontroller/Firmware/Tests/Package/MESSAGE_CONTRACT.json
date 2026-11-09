@@ -1,0 +1,66 @@
+{
+  "protocol": "MAVLink 2",
+  "dialect": "common",
+  "transport": {"port_default": "COM11", "baud": 115200, "data_bits": 8, "parity": "none", "stop_bits": 1, "flow_control": "none"},
+  "source": {"system_id": 1, "component_id": 200},
+  "transmit_only": true,
+  "signed_packets": false,
+  "packet_sequence": "One modulo-256 sequence across every message type",
+  "messages": [
+    {
+      "name": "OPTICAL_FLOW_RAD", "id": 106, "crc_extra": 138, "payload_bytes": 44, "nominal_hz": 10,
+      "fields": {
+        "time_usec": "64-bit boot time at flow window end; host read-completion timestamps with 1 ms resolution",
+        "sensor_id": 0,
+        "integration_time_us": "Actual accumulated burst-read interval; 0 when no valid integration is available",
+        "integrated_x": "Accumulated X angular flow in radians",
+        "integrated_y": "Accumulated Y angular flow in radians",
+        "integrated_xgyro": "IMU RH X rotation in radians over the same boundaries; NaN if unavailable",
+        "integrated_ygyro": "IMU RH Y rotation in radians over the same boundaries; NaN if unavailable",
+        "integrated_zgyro": "IMU RH Z rotation in radians over the same boundaries; NaN if unavailable",
+        "temperature": "32767 project placeholder for unknown; not a measured temperature or a common.xml-defined sentinel",
+        "quality": "0 invalid/no valid flow, otherwise 1..255 from weakest normalized bright-mode SQUAL in the window",
+        "time_delta_distance_us": "0; not applicable while distance is unknown",
+        "distance": "-1.0 m, unknown: center-of-flow/ToF optical alignment is not verified"
+      },
+      "flow_scale_rad_per_count": "1/(11.914*39.3701), provisional nominal PAW3902 scale",
+      "axis_mapping": "Identity signed sensor axes by default; configurable in MavlinkTelemetry.h, calibration pending",
+      "gyro_integration": "Zero-order hold of timestamped IMU samples, gaps bounded to 20 ms; not hardware synchronization"
+    },
+    {
+      "name": "DISTANCE_SENSOR", "id": 132, "crc_extra": 85, "base_payload_bytes": 14, "maximum_payload_bytes": 39, "nominal_hz": 10,
+      "fields": {
+        "time_boot_ms": "32-bit boot time of foreground sample evaluation",
+        "min_distance": "1 cm nominal",
+        "max_distance": "3000 cm nominal; performance depends on target/environment",
+        "current_distance": "Accepted range rounded from millimetres to centimetres",
+        "type": "0 MAV_DISTANCE_SENSOR_LASER",
+        "id": 0,
+        "orientation": "25 MAV_SENSOR_ROTATION_PITCH_270 (downward); mounting assumption",
+        "covariance": "255 unknown",
+        "horizontal_fov": "0 unknown",
+        "vertical_fov": "0 unknown",
+        "quaternion": [0, 0, 0, 0],
+        "signal_quality": "SDK quality clamped to 2..100 percent for accepted samples"
+      },
+      "validity": "Omit entire message unless fresh, valid, rangeValid, SDK per-frame status 0, amplitude >0, quality >1, and 10<=range_mm<=30000. No fabricated invalid-distance sentinel."
+    },
+    {
+      "name": "SCALED_IMU", "id": 26, "crc_extra": 170, "base_payload_bytes": 22, "maximum_payload_bytes": 24, "nominal_hz": 10,
+      "fields": {
+        "time_boot_ms": "32-bit timestamp of latest fresh sample",
+        "xacc_yacc_zacc": "Signed accelerometer components in mg, saturated to int16",
+        "xgyro_ygyro_zgyro": "Signed angular rates in mrad/s, converted from mdps and saturated to int16",
+        "xmag_ymag_zmag": "0; no magnetometer measurement",
+        "temperature": "0; not supplied"
+      },
+      "validity": "Omit when IMU is not fresh"
+    },
+    {
+      "name": "HEARTBEAT", "id": 0, "crc_extra": 50, "payload_bytes": 9, "nominal_hz": 1,
+      "fields": {"custom_mode": 0, "type": "18 MAV_TYPE_ONBOARD_CONTROLLER", "autopilot": "8 MAV_AUTOPILOT_INVALID", "base_mode": 0, "system_status": "4 MAV_STATE_ACTIVE: running, not sensor health certification", "mavlink_version": 3}
+    }
+  ],
+  "serialization": "Little endian, MAVLink2 trailing-zero payload trimming (at least 1 byte retained), standard CRC-X25 including CRC extra",
+  "flight_readiness": "Not established. Precise distance measurement, rigid-mount X/Y flow/gyro rotation calibration and optical integration safety remain unverified."
+}

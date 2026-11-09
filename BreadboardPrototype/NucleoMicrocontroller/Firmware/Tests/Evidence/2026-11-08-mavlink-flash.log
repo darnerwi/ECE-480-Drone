@@ -1,0 +1,58 @@
+﻿      -------------------------------------------------------------------
+                       STM32CubeProgrammer v2.23.0                  
+      -------------------------------------------------------------------
+
+ST-LINK SN  : 0671FF495786534867181650
+ST-LINK FW  : V2J48M35
+Board       : NUCLEO-F103RB
+Voltage     : 3.24V
+SWD freq    : 4000 KHz
+Connect mode: Under Reset
+Reset mode  : Hardware reset
+Device ID   : 0x410
+Revision ID : Rev X
+Device name : STM32F101/F102/F103 Medium-density
+NVM size    : 128 KBytes
+Device type : MCU
+Device CPU  : Cortex-M3
+BL Version  : --
+
+
+
+Opening and parsing file: ECE_480_Optical_Flow_Prototype.elf
+
+
+Memory Programming ...
+  File          : ECE_480_Optical_Flow_Prototype.elf
+  Size          : 126.97 KB 
+  Address       : 0x08000000
+
+
+Erasing memory corresponding to segment 0:
+Erasing internal memory sectors [0 126]
+Download in Progress:
+�������������������������������������������������� 0%
+������ 13%������� 26%������� 40%������ 53%������� 66%������� 80%������ 93%���� 100%
+
+File download complete
+Time elapsed during download operation: 00:00:07.605
+
+
+
+Verifying...
+
+
+Read progress:
+�������������������������������������������������� 50%
+�������������������������������������������������� 100%
+
+Time elapsed during verifying operation: 00:00:00.874
+
+
+Download verified successfully
+
+
+
+MCU Reset
+
+Software reset is performed

@@ -1,0 +1,70 @@
+{
+  "elapsed_s": 30.015816999948584,
+  "expected_source": "1/200",
+  "message_counts": {
+    "SCALED_IMU": 299,
+    "OPTICAL_FLOW_RAD": 299,
+    "DISTANCE_SENSOR": 195,
+    "HEARTBEAT": 30
+  },
+  "estimated_rates_hz": {
+    "SCALED_IMU": 9.987295456381977,
+    "OPTICAL_FLOW_RAD": 9.98728313878472,
+    "DISTANCE_SENSOR": 6.501552872445379,
+    "HEARTBEAT": 0.998692078415821
+  },
+  "missing_message_types": [],
+  "other_source_counts": {},
+  "problems": {
+    "estimated_missing_packets": 0,
+    "flow_quality_zero": 56,
+    "invalid_flow_integration_time": 33,
+    "DISTANCE_SENSOR_timestamp_gap_over_500ms": 1
+  },
+  "flow_integration_us": {
+    "count": 266,
+    "min": 10000,
+    "max": 100000,
+    "mean": 82819.54887218046,
+    "rms": 87429.8859796009
+  },
+  "distance": {
+    "valid_metres": {
+      "count": 195,
+      "min": 3.25,
+      "max": 15.98,
+      "mean": 11.580358974358989,
+      "rms": 13.046448834050103
+    },
+    "unknown_quality_records": 0,
+    "tape_check": "OUTSIDE_TOLERANCE",
+    "expected_metres": 1.0,
+    "tolerance_metres": 0.05,
+    "errors_metres": {
+      "count": 195,
+      "min": 2.25,
+      "max": 14.98,
+      "mean": 10.58035897435899,
+      "rms": 12.167543270141644
+    },
+    "readings_within_tolerance": 0
+  },
+  "sensor_checks": {
+    "flow": "VALID_FLOW_SEEN",
+    "range": "VALID_RANGE_SEEN",
+    "imu": "IMU_MESSAGES_SEEN"
+  },
+  "rotation": {
+    "state": "NOT_REQUESTED"
+  },
+  "scope": "Protocol and bench metrics only. No optical-safety or flight-readiness certification.",
+  "raw_bytes": 35215,
+  "bad_data_records": 0,
+  "discarded_bytes": 0,
+  "crc_failures": 0,
+  "ascii_sensor_output_seen": false,
+  "interrupted": false,
+  "error": null,
+  "jsonl": "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-11-08-mavlink-tape-1m.jsonl",
+  "raw": "C:\\Users\\prana\\School\\FS26\\ECE 480 (Senior Design)\\Software\\ECE-480-Drone\\BreadboardPrototype\\NucleoMicrocontroller\\Firmware\\Tests\\Evidence\\2026-11-08-mavlink-tape-1m.mavlink"
+}

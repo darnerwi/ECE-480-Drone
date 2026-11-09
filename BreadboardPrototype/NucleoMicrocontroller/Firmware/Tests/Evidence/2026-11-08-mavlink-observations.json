@@ -1,0 +1,11 @@
+﻿{
+    "note":  "Descriptive live data only; not a controlled stationary or calibration test",
+    "imu_records":  149,
+    "imu_mean_ax_mg":  66.3489932885906,
+    "imu_mean_ay_mg":  -21.44295302013423,
+    "imu_mean_az_mg":  982.16107382550331,
+    "flow_records":  149,
+    "flow_positive_quality":  50,
+    "actual_target_distance_user_report":  "roughly 3 m; not tape-measured",
+    "recorded_distance_cm":  319
+}

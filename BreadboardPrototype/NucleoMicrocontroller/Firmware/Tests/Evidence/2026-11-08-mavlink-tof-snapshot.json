@@ -1,0 +1,21 @@
+﻿{
+    "note":  "Read-only nonhalting RAM snapshot; foreground may update during read",
+    "image_sha256":  "42E828166CDFDBE78044F1623CA1698FD00DA7BC053EB2CF5F0AB9CDB5041A67",
+    "argus_results_address":  "0x20000398",
+    "sdk_frame_status":  0,
+    "bin_range_mm":  78238.0256652832,
+    "bin_amplitude_raw":  1721,
+    "bin_quality":  30,
+    "aux_temp_c":  41.3125,
+    "aux_iapd_raw":  33512,
+    "sample_range_mm":  78238,
+    "sample_amplitude":  107,
+    "sample_quality":  30,
+    "sample_sdk_status":  0,
+    "sample_valid":  true,
+    "sample_range_valid":  true,
+    "tof_health_status":  1,
+    "tof_health_samples":  4056,
+    "tof_health_errors":  0,
+    "tof_last_api_error":  0
+}

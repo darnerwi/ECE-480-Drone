@@ -18,6 +18,8 @@ struct TofSample {
   uint32_t amplitude = 0U;
   /* Signal quality as a percentage: 0 = n/a, 1 = bad, 100 = good. */
   uint8_t quality = 0U;
+  /* Argus_EvaluateData success does not imply this per-frame status is OK. */
+  int32_t sdkStatus = 0;
   /* valid = a frame was evaluated without error.
    * rangeValid = that frame carried a usable distance. */
   bool valid = false;

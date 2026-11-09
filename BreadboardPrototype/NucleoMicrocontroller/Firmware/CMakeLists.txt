@@ -29,6 +29,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS TRUE)
 
 # Core project settings
 project(${CMAKE_PROJECT_NAME} LANGUAGES C CXX ASM)
+option(TELEMETRY_MAVLINK "Send binary MAVLink2 instead of text over USART2" OFF)
 message("Build type: " ${CMAKE_BUILD_TYPE})
 
 # Enable CMake support for ASM and C languages
@@ -36,6 +37,8 @@ enable_language(C ASM)
 
 # Create an executable object type
 add_executable(${CMAKE_PROJECT_NAME})
+set_property(TARGET ${CMAKE_PROJECT_NAME} APPEND PROPERTY LINK_DEPENDS
+    "${CMAKE_CURRENT_SOURCE_DIR}/STM32F103xx_FLASH.ld")
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
@@ -58,6 +61,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     App/Src/s2pi.c
     App/Src/timer.c
     App/Src/irq.c
+    App/Src/MavlinkTelemetry.cpp
 )
 
 # Add include paths
@@ -68,7 +72,7 @@ target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
 
 # Add project symbols (macros)
 target_compile_definitions(${CMAKE_PROJECT_NAME} PRIVATE
-    # Add user defined symbols
+    TELEMETRY_MAVLINK=$<BOOL:${TELEMETRY_MAVLINK}>
 )
 
 # Remove wrong libob.a library dependency when using cpp files
